@@ -1,5 +1,7 @@
 # Business Model Confidence Report — v1.9.120
 
+> **Superseded by [v1.9.121](business-model-confidence-v1.9.121.md) (2026-11-29)**
+
 **Date:** 2026-11-29  
 **Repo:** [AI-Certification-Customer-Development](https://github.com/rifaterdemsahin/AI-Certification-Customer-Development)  
 **Produced by:** the `business-model-sanity-check` skill

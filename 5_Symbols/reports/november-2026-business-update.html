@@ -54,7 +54,7 @@
                 <li><strong>📅 Report date:</strong> 29 November 2026 (founder update; v1.1 adds per-event costs, the plan, and charts)</li>
                 <li><strong>🧭 Stage:</strong> Stage 1 Discovery &rarr; early Stage 2 Validation evidence</li>
                 <li><strong>⏳ Operating mode:</strong> Side business next to a full-time contract role</li>
-                <li><strong>📝 Source doc:</strong> <a href="../toolbox/markdown_renderer.html?src=7_Testing_Known/reports/november-2026-business-update-v1.1.0.md" style="color: var(--color-primary);">november-2026-business-update-v1.1.0.md</a></li>
+                <li><strong>📝 Source doc:</strong> <a href="../toolbox/markdown_renderer.html?src=7_Testing_Known/reports/november-2026-business-update-v1.1.0.md" style="color: var(--color-primary);">november-2026-business-update-v1.1.0.md</a> &middot; <a href="#sole-trader-vs-ltd-check" style="color: var(--color-primary);">⚖️ Sole trader vs Ltd check</a> (<a href="../toolbox/markdown_renderer.html?src=7_Testing_Known/reports/uk-tax-structure-sanity-check-v1.0.0.md" style="color: var(--color-primary);">full working</a>)</li>
                 <li><strong>🧪 Hypotheses touched:</strong> <a href="../hypotheses/hyp-h37.html" style="color: var(--color-primary);">H37 (new)</a>, <a href="../hypotheses/hyp-h36.html" style="color: var(--color-primary);">H36 (new)</a>, <a href="../hypotheses/hyp-h17.html" style="color: var(--color-primary);">H17</a>, <a href="../hypotheses/hyp-h18.html" style="color: var(--color-primary);">H18</a>, <a href="../hypotheses/hyp-h5.html" style="color: var(--color-primary);">H5</a>, <a href="../hypotheses/hyp-h9.html" style="color: var(--color-primary);">H9</a>, <a href="../hypotheses/hyp-h2.html" style="color: var(--color-primary);">H2</a>, <a href="../hypotheses/hyp-h8.html" style="color: var(--color-primary);">H8</a>, <a href="../hypotheses/hyp-h30.html" style="color: var(--color-primary);">H30</a>, <a href="../hypotheses/hyp-h33.html" style="color: var(--color-primary);">H33</a>, <a href="../hypotheses/hyp-h34.html" style="color: var(--color-primary);">H34</a></li>
             </ul>
         </div>
@@ -639,6 +639,108 @@
             </div>
         </section>
 
+        <!-- Strategy check: sole trader vs Ltd -->
+        <section class="content-section animate-fade-in" id="sole-trader-vs-ltd-check">
+            <h2 class="section-title">⚖️ Strategy Check: Sole Trader vs. Ltd (UK, 2026/27)</h2>
+            <div class="card">
+                <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">A strict UK tax and legal check of this advice from a chat about how to structure the business. Each line is scored ✅ accurate, ⚠️ partly right / confused, ❌ wrong. Full working: <a href="../toolbox/markdown_renderer.html?src=7_Testing_Known/reports/uk-tax-structure-sanity-check-v1.0.0.md" style="color: var(--color-primary);">uk-tax-structure-sanity-check-v1.0.0.md</a>. Linked hypothesis: <a href="../hypotheses/hyp-h33.html" style="color: var(--color-primary);">H33</a> (cost and time ledger).</p>
+                <div class="ledger-scroll">
+                <table class="ledger">
+                    <thead><tr><th>#</th><th>Claim in the chat</th><th>Verdict</th><th>Why</th></tr></thead>
+                    <tbody>
+                        <tr><td>1</td><td>"In the sole trader route any losses can be used to reduce your tax"</td><td>⚠️ Partly</td><td>Trading losses can be set against other income (sideways relief), carried back in the first 4 years, or carried forward. But not <em>any</em> loss: the trade must be commercial and run with a view to profit. Relief is capped at £25,000/yr if you work on it under 10 hrs/week, and total reliefs at the greater of £50,000 or 25% of income. It cuts income tax only, not National Insurance.</td></tr>
+                        <tr><td>2</td><td>"You cannot do this with the Ltd"</td><td>✅ Mostly</td><td>A company is a separate taxpayer. Its losses stay inside it (used against the company's own profits, carried back 12 months or forward) and never reduce your personal PAYE tax. Narrow exception: share loss relief if the company fails and your subscribed shares become worthless.</td></tr>
+                        <tr><td>3</td><td>"Can sole trader reduce my inside IR35 tax?"</td><td>⚠️ Yes, but only income tax</td><td>Inside-IR35 pay (umbrella, agency payroll, or a deemed payment under the off-payroll rules) is employment income. A sole trader loss reduces total taxable income, so you get some PAYE income tax back through Self Assessment. Class 1 NICs, employer NICs and the apprenticeship levy taken by an umbrella are not refunded.</td></tr>
+                        <tr><td>4</td><td>"The losses just become a director loan and you don't pay Corp tax on it"</td><td>❌ Confused</td><td>A loss is a tax figure that sits in the company; it does not "become" a director loan. The director's loan account just records money moving between you and the company. Money you lend in can come back tax-free, but it gives no tax relief. Money you take out of a loss-making company can't be a lawful dividend (no profits). It becomes an overdrawn loan: a s455 charge if not repaid within 9 months of year end, a benefit-in-kind above £10,000, and income tax if written off. No Corporation Tax is due simply because there is no profit, not because of the loan.</td></tr>
+                        <tr><td>5</td><td>"So it is 19% discount on the Ltd vs reducing your high tax bracket"</td><td>❌ Misleading</td><td>19% is the small profits rate on company <em>profits</em> (up to £50,000; 25% above £250,000; about 26.5% at the margin in between). A company loss saves nothing until the company has profits to set it against. Profit taken out as dividends is taxed again (10.75% / 35.75% / 39.35% in 2026/27). That makes extracted profit cost about 46&ndash;49% for a higher or additional-rate taxpayer, not 19%.</td></tr>
+                        <tr><td>6</td><td>"So the sole trader route wins"</td><td>⚠️ For now, for different reasons</td><td>While the business makes losses, a sole trader next to £100k+ PAYE pay is usually the better choice. Losses get relief at 40&ndash;60% now (up to 45% above £125,140). The paperwork is simpler. Once it is reliably profitable, or once enterprise clients want a company, a Ltd can win: profits kept in the company pay 19&ndash;25%, and the owner's liability is limited.</td></tr>
+                        <tr><td>7</td><td>"As it is just presenting training there is not any liability issues"</td><td>❌ Wrong</td><td>Training carries contract, consumer-law, negligent-advice, IP, data-protection, confidentiality, safeguarding and venue-injury risks. As a sole trader you carry all of them personally, with no limited liability, so insurance matters more, not less. The 300-bot enterprise framework is delivery for clients in the full sense.</td></tr>
+                    </tbody>
+                </table>
+                </div>
+            </div>
+
+            <div class="card chart-wrap" style="margin-top: 1.25rem;">
+                <h3 style="font-size: 1.05rem; margin-bottom: 0.75rem;">📉 What a £10,000 loss is worth in tax, by structure (illustration)</h3>
+                <svg viewBox="0 0 680 260" role="img" aria-label="Bar chart: tax value of a £10,000 loss. Sole trader against PAYE: £4,000 at 40 percent, £4,500 at 45 percent, up to £6,000 in the 100k to 125k taper. Ltd with no profits: £0 now. Ltd later against company profits at 19 percent: £1,900">
+                    <g font-family="Inter, system-ui, sans-serif" font-size="12.5">
+                        <line x1="230" y1="15" x2="230" y2="215" stroke="currentColor" stroke-opacity="0.3"/>
+                        <text x="220" y="38" text-anchor="end" fill="currentColor" fill-opacity="0.85">🧾 Sole trader, 60% taper band</text>
+                        <rect x="230" y="24" width="360" height="24" rx="4" fill="#10b981"/>
+                        <text x="598" y="41" fill="currentColor" font-weight="700">£6,000</text>
+                        <text x="220" y="78" text-anchor="end" fill="currentColor" fill-opacity="0.85">🧾 Sole trader, 45% band</text>
+                        <rect x="230" y="64" width="270" height="24" rx="4" fill="#10b981" fill-opacity="0.8"/>
+                        <text x="508" y="81" fill="currentColor" font-weight="700">£4,500</text>
+                        <text x="220" y="118" text-anchor="end" fill="currentColor" fill-opacity="0.85">🧾 Sole trader, 40% band</text>
+                        <rect x="230" y="104" width="240" height="24" rx="4" fill="#10b981" fill-opacity="0.65"/>
+                        <text x="478" y="121" fill="currentColor" font-weight="700">£4,000</text>
+                        <text x="220" y="158" text-anchor="end" fill="currentColor" fill-opacity="0.85">🏢 Ltd, later profits at 19%</text>
+                        <rect x="230" y="144" width="114" height="24" rx="4" fill="#6366f1"/>
+                        <text x="352" y="161" fill="currentColor" font-weight="700">£1,900 (later)</text>
+                        <text x="220" y="198" text-anchor="end" fill="currentColor" fill-opacity="0.85">🏢 Ltd, no profits yet</text>
+                        <rect x="230" y="184" width="3" height="24" rx="1" fill="#ef4444"/>
+                        <text x="241" y="201" fill="currentColor" font-weight="700">£0 now (carried forward)</text>
+                        <text x="20" y="232" fill="currentColor" fill-opacity="0.6" font-size="11.5">Income tax only (no NIC refund). The 60% figure applies only to income between £100k and £125,140.</text>
+                        <text x="20" y="248" fill="currentColor" fill-opacity="0.6" font-size="11.5">Sideways relief is capped at £25k/yr if you work on the trade under 10 hrs/week.</text>
+                    </g>
+                </svg>
+            </div>
+
+            <div class="learn-grid" style="margin-top: 1.25rem;">
+                <div class="learn-card">
+                    <h3>1️⃣ How inside IR35 meets a sole trader</h3>
+                    <p>Your contract pay goes through PAYE whatever the route: an umbrella employer, agency payroll, or, if you used your own Ltd, a deemed payment under the off-payroll rules. The sole trader must be a <strong>separate, genuine trade</strong> (training and courses). You can't move the contract income into it. A sole trader loss goes on your Self Assessment return and reduces total income, which can also win back part of the personal allowance above £100k. Claim within 12 months after the 31 January filing date for the loss year (a 2026/27 loss → by 31 Jan 2029). New from 6 April 2026: agencies, or clients where there is no agency, are jointly liable for an umbrella's unpaid PAYE. That affects who you contract with, not your loss relief.</p>
+                </div>
+                <div class="learn-card">
+                    <h3>2️⃣ Ltd losses vs. the director's loan account</h3>
+                    <p>Company trading losses: set against the company's profits of the same year, carried back 12 months, or carried forward against future company profits. The director's loan account is separate. <strong>Credit</strong> (you lent the company money): repayable to you tax-free, but no relief. <strong>Overdrawn</strong> (you took money out with no profits to pay dividends from): a s455 charge of 33.75% (check whether it moved with the April 2026 dividend rates), refunded once repaid. Also a benefit-in-kind on loans over £10,000, and taxed as income if written off. In a liquidation, a liquidator can reclaim an overdrawn balance.</p>
+                </div>
+                <div class="learn-card">
+                    <h3>3️⃣ The real numbers on "19%"</h3>
+                    <p>Corporation Tax 2026/27: 19% up to £50,000 profit, 25% above £250,000, marginal relief between. £10,000 of profit taken out as a dividend by a higher-rate taxpayer: £1,900 CT, then 35.75% on £7,600 (after the £500 dividend allowance) ≈ £2,717, about 46% in total. At the additional rate it is about 49%, and more inside the £100k&ndash;£125k taper. As a sole trader the same £10,000 profit pays 40&ndash;60% income tax, with no Class 4 NIC below £12,570 of profit. The 19% only "wins" while profit stays inside the company.</p>
+                </div>
+                <div class="learn-card">
+                    <h3>4️⃣ Training still carries liability</h3>
+                    <p>📜 Contract and consumer law: refunds, the 14-day cancellation right for online sales, "reasonable care and skill". 🧠 Negligent advice if someone relies on your architecture guidance. ©️ IP: exam content is under the candidate NDA, plus third-party images and music, and AI model licences. 🔐 UK GDPR: Eventbrite and Skool data, recordings. 🤝 Confidentiality and the VIP mutual NDA. 🏫 Safeguarding and parental consent for under-18s at sixth form colleges (DBS may be asked). 🩹 Injury at a venue. 📣 Marketing claims: no pass guarantee (unfair-practice rules).</p>
+                </div>
+            </div>
+
+            <div class="spec-box" style="margin-top: 1.25rem; border-left-color: #f59e0b;">
+                <div class="spec-title">⚠️ Edge cases that matter for this business</div>
+                <div class="spec-desc">
+                    <ul style="padding-left: 1.1rem; line-height: 1.6; margin: 0.25rem 0 0;">
+                        <li>🎓 <strong>Commercial-basis test vs. "free for students".</strong> Losses only get relief if the trade is run commercially, with a view to profit. Giving the product away and charging £1 can look like a hobby to HMRC. Keep a written plan showing the route to profit: paid cohorts, the $10/mo tier, enterprise work. Early-years carry-back needs a reasonable expectation of profit within a reasonable time.</li>
+                        <li>⏱️ <strong>The 10-hours-a-week line.</strong> Next to a full-time contract you may be a "non-active" trader. Relief is then capped at £25,000 a year, which is above today's likely loss, but keep a time log.</li>
+                        <li>🏚️ <strong>Old company in liquidation.</strong> If it is a solvent liquidation (MVL) and you start a <em>similar</em> trade within 2 years, an anti-avoidance rule can tax the liquidation payout as income instead of capital. Training and courses may count as different from IT contracting, but not if the old company also sold courses. Check this one.</li>
+                        <li>🧾 <strong>Trading allowance trap.</strong> Using the £1,000 trading allowance means no expenses and no loss relief. With costs above income, claim actual expenses instead.</li>
+                        <li>🎨 <strong>Model licences for the local studio.</strong> Kokoro-82M and FLUX.1 [schnell] are Apache-2.0. FLUX.1 [dev] is under a non-commercial model licence, so confirm it covers a paid course before using it.</li>
+                        <li>🛡️ <strong>Insurance.</strong> Public liability (the £10/mo per venue) covers injury. Professional indemnity covers negligent advice. Employer's liability is compulsory only once you have employees, not freelancers like Marianna.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="spec-box" style="margin-top: 1.25rem; border-left-color: var(--color-success);">
+                <div class="spec-title">🧾 Bottom line</div>
+                <div class="spec-desc">
+                    <strong>True:</strong> while the business is loss-making, a sole trader next to £100k+ PAYE pay can turn losses into an income tax refund at 40&ndash;60%. A Ltd's losses stay locked in the company. <strong>Misleading:</strong> the "19% discount", which compares a profit rate with a loss and ignores dividend tax. <strong>Wrong:</strong> losses "becoming a director loan", and training having "no liability". <strong>Strategy kept:</strong> sole trader for the validation stage (HMRC registration in progress, Mettle started), with public liability and professional indemnity cover. Revisit a Ltd once profit is steady or enterprise clients ask for one.
+                    <br><br>
+                    <strong>❓ Ask a qualified UK accountant:</strong>
+                    <ol style="padding-left: 1.25rem; line-height: 1.6; margin: 0.4rem 0 0;">
+                        <li>Does the training trade pass the commercial-basis and "view to profit" tests with free student access?</li>
+                        <li>Sideways relief against the inside-IR35 pay this year, or early-years carry-back against the last 3 years: which gives the bigger refund?</li>
+                        <li>Am I a "non-active" trader (under 10 hrs/week), and how should I record hours?</li>
+                        <li>Cash basis or accruals, and how should the GPUs and the 12-GPU rig be treated (private-use share)?</li>
+                        <li>Could the old company's liquidation trigger the 2-year anti-avoidance rule if I start a training trade?</li>
+                        <li>Pension contributions or Gift Aid to get back below £100k: what is the best mix with my umbrella?</li>
+                        <li>At what profit level, or which client requirement, should I incorporate, and can I transfer the trade tax-efficiently?</li>
+                        <li>Is the course content clear of exam-NDA material and third-party IP, and are the AI model licences OK for paid use?</li>
+                    </ol>
+                    <br>
+                    <em>General guidance based on UK rules for 2026/27 as understood on 29 Nov 2026. Not tax or legal advice; rates and thresholds change.</em>
+                </div>
+            </div>
+        </section>
+
         <!-- Founder time -->
         <section class="content-section animate-fade-in">
             <h2 class="section-title">⏳ Founder Time &amp; Next Steps</h2>
@@ -678,7 +780,7 @@
                 <span class="footer-text">Prepared for: Rifat Erdem Sahin</span>
             </div>
             <span class="footer-text" style="font-size: 0.8rem; opacity: 0.85; border-top: 1px solid rgba(255,255,255,0.05); width: 100%; padding-top: 0.5rem; margin-top: 0.5rem;">
-                Latest Change: v1.1 adds per-event costs, break-even and YouTube trend charts, the local AI studio, and the plan (2026-11-29) (<a href="https://github.com/rifaterdemsahin/AI-Certification-Customer-Development/commits/main/5_Symbols/reports/november-2026-business-update.html" target="_blank" style="color: var(--color-primary); text-decoration: underline;">GitHub Page History</a> | <a href="https://rifaterdemsahin.github.io/AI-Certification-Customer-Development/5_Symbols/reports/november-2026-business-update.html" target="_blank" style="color: var(--color-primary); text-decoration: underline;">Live Page</a>)
+                Latest Change: Added the sole trader vs Ltd strategy check (UK 2026/27); v1.1 per-event costs, charts, local AI studio and plan (2026-11-29) (<a href="https://github.com/rifaterdemsahin/AI-Certification-Customer-Development/commits/main/5_Symbols/reports/november-2026-business-update.html" target="_blank" style="color: var(--color-primary); text-decoration: underline;">GitHub Page History</a> | <a href="https://rifaterdemsahin.github.io/AI-Certification-Customer-Development/5_Symbols/reports/november-2026-business-update.html" target="_blank" style="color: var(--color-primary); text-decoration: underline;">Live Page</a>)
             </span>
         </div>
     </footer>
