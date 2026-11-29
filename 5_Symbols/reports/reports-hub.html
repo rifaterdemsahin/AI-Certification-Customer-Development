@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports | AI Certification Helper</title>
+    <link rel="stylesheet" href="../toolbox/style.css">
+    <style>
+        .report-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+        .report-tile { display: block; border: 1px solid var(--border-color); border-radius: 12px; padding: 1.1rem; background: var(--bg-card); text-decoration: none; color: inherit; transition: border-color 0.2s ease; }
+        .report-tile:hover { border-color: var(--color-primary); }
+        .report-tile h3 { font-size: 1rem; margin: 0.35rem 0; color: var(--text-primary); }
+        .report-tile p { font-size: 0.86rem; color: var(--text-secondary); margin: 0; line-height: 1.5; }
+    </style>
+</head>
+<body>
+    <div id="site-header"></div>
+
+    <main class="container">
+
+        <a href="../../index.html" style="color: var(--text-secondary); text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; margin-bottom: 1.5rem; font-weight: 500;">
+            &larr; Back to Hub
+        </a>
+
+        <div class="card animate-fade-in" style="margin-bottom: 2.5rem; border-left: 5px solid var(--color-primary);">
+            <span class="badge">📚 Reports</span>
+            <h1 style="font-family: var(--font-heading); font-size: 2.25rem; margin: 0.75rem 0 1rem;">Reports</h1>
+            <p style="color: var(--text-secondary); line-height: 1.6; max-width: 850px;">Monthly business updates and the standing scorecards in one place. Monthly reports log what really happened: money in, money out, and decisions. Every new number links back to <a href="../toolbox/markdown_renderer.html?src=4_Formula/HYPOTHESIS.md" style="color: var(--color-primary);">4_Formula/HYPOTHESIS.md</a>.</p>
+        </div>
+
+        <section class="content-section animate-fade-in">
+            <h2 class="section-title">📅 Monthly Business Reports</h2>
+            <div class="report-grid">
+                <a class="report-tile" href="november-2026-business-update.html" style="border-left: 4px solid var(--color-primary);">
+                    <span class="status-pill">Latest &middot; 2026-11-29</span>
+                    <h3>November 2026 Business Model Update</h3>
+                    <p>£200 Eventbrite (10 × £20), 5 of 50 Skool members paying £1, ~£550/mo fixed cost, free platform for students, sole trader + Mettle plan, first certificate (Sude). New hypothesis H36.</p>
+                </a>
+            </div>
+        </section>
+
+        <section class="content-section animate-fade-in">
+            <h2 class="section-title">🧪 Standing Scorecards</h2>
+            <div class="report-grid">
+                <a class="report-tile" href="../dashboard/confidence-report.html"><h3>🧪 Business Model Confidence Report</h3><p>Versioned sanity-check score of the whole model, plus what would move each part of the score up.</p></a>
+                <a class="report-tile" href="../dashboard/how-to-move-the-score.html"><h3>📈 How to Move the Score</h3><p>The evidence each score part needs to go up.</p></a>
+                <a class="report-tile" href="../dashboard/hypotheses-print.html"><h3>🖨️ Hypotheses Print Sheet</h3><p>H1&ndash;H36 one-line claims and status, ready to print.</p></a>
+                <a class="report-tile" href="../hypotheses/hypothesis.html"><h3>💭 Hypothesis Tracker</h3><p>Every falsifiable claim with its status.</p></a>
+                <a class="report-tile" href="../dashboard/project-stats.html"><h3>📊 Project Stats</h3><p>Site and repository statistics.</p></a>
+                <a class="report-tile" href="../bmc/business-model-canvas.html"><h3>🖼️ Business Model Canvas</h3><p>The 9 blocks, updated with the November 2026 numbers.</p></a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container" style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem; text-align: center;">
+            <div style="display: flex; justify-content: space-between; width: 100%; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                <span class="footer-text">© 2026 AI Certification Helper. Customer Development blueprint based on Steve Blank's framework.</span>
+                <span class="footer-text">Prepared for: Rifat Erdem Sahin</span>
+            </div>
+            <span class="footer-text" style="font-size: 0.8rem; opacity: 0.85; border-top: 1px solid rgba(255,255,255,0.05); width: 100%; padding-top: 0.5rem; margin-top: 0.5rem;">
+                Latest Change: Reports menu created with the November 2026 report (2026-11-29) (<a href="https://github.com/rifaterdemsahin/AI-Certification-Customer-Development/commits/main/5_Symbols/reports/reports-hub.html" target="_blank" style="color: var(--color-primary); text-decoration: underline;">GitHub Page History</a> | <a href="https://rifaterdemsahin.github.io/AI-Certification-Customer-Development/5_Symbols/reports/reports-hub.html" target="_blank" style="color: var(--color-primary); text-decoration: underline;">Live Page</a>)
+            </span>
+        </div>
+    </footer>
+
+    <script src="../toolbox/nav.js"></script>
+    <script src="../toolbox/main.js"></script>
+</body>
+</html>

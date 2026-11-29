@@ -28,6 +28,7 @@
         {
             type: 'dropdown', label: 'Favorites', emoji: '⭐', className: 'nav-favorites', items: [
                 ['5_Symbols/dashboard/favorites.html', '⭐ Favorites Hub &amp; Feedback'],
+                ['5_Symbols/reports/november-2026-business-update.html', '📅 November 2026 Business Update', '2026-11-29'],
                 ['5_Symbols/growth/hands-on-obs-course-section.html', '📹 Hands-on OBS Course Section', '2026-09-17'],
                 ['5_Symbols/dashboard/hypotheses-print.html', '🖨️ Hypotheses Print Sheet', '2026-09-06'],
                 ['5_Symbols/strategy/slogan.html', '📣 Slogan: Get Certified in AI. Shape the Future.', '2026-09-04'],
@@ -359,6 +360,19 @@
             ]
         },
         {
+            type: 'dropdown', label: 'Reports', emoji: '📚', className: 'nav-reports', items: [
+                ['5_Symbols/reports/reports-hub.html', '📚 Reports Hub'],
+                { header: '📅 Monthly Business Reports' },
+                ['5_Symbols/reports/november-2026-business-update.html', '📅 November 2026 Business Update', '2026-11-29'],
+                ['5_Symbols/toolbox/markdown_renderer.html?src=7_Testing_Known/reports/november-2026-business-update-v1.0.0.md', '📝 November 2026 Report (Markdown v1.0)'],
+                { header: '🧪 Scorecards' },
+                ['5_Symbols/dashboard/confidence-report.html', '🧪 Business Model Confidence Report'],
+                ['5_Symbols/dashboard/how-to-move-the-score.html', '📈 How to Move the Score'],
+                ['5_Symbols/dashboard/hypotheses-print.html', '🖨️ Hypotheses Print Sheet'],
+                ['5_Symbols/dashboard/project-stats.html', '📊 Project Stats']
+            ]
+        },
+        {
             type: 'dropdown', label: 'Docs', emoji: '📄', className: 'nav-docs', items: [
                 { header: '📄 Core Docs' },
                 ['5_Symbols/toolbox/markdown_renderer.html?src=README.md', '📖 README'],
@@ -446,6 +460,10 @@
 
     // Search Index representing all pages for full-text and tag matching
     var searchIndex = [
+        { url: '5_Symbols/reports/november-2026-business-update.html', title: '📅 November 2026 Business Model Update', desc: 'Monthly report: £200 Eventbrite (10 × £20 Cambridge onsite), 5 of 50 Skool members paying £1, £450 storage + £100 AI inference, $30 rooms, $3 videos (first passed 600 views), free platform for students, sole trader + Mettle account during validation, first certificate (Sude), GSAP / Remotion / HyperFrames.', cat: 'Reports', tags: 'november 2026 monthly report business model update eventbrite cambridge onsite skool symbolic support law of large numbers students free sole trader mettle liquidation sixth form college shooting gsap remotion hyperframes certificates sude storage ai inference h36 h17 h5 h9 h2 h8 h33 h34' },
+        { url: '5_Symbols/reports/reports-hub.html', title: '📚 Reports Hub', desc: 'Monthly business reports and standing scorecards (confidence report, hypotheses print sheet, project stats).', cat: 'Reports', tags: 'reports hub monthly report scorecards confidence' },
+        { url: '5_Symbols/toolbox/markdown_renderer.html?src=7_Testing_Known/reports/november-2026-business-update-v1.0.0.md', title: 'November 2026 Business Model Update v1.0 (Markdown)', desc: 'Source markdown for the November 2026 monthly business report.', cat: 'Docs', tags: 'november 2026 report markdown v1.0 eventbrite skool sole trader mettle h36' },
+        { url: '5_Symbols/hypotheses/hyp-h36.html', title: 'H36 · Free for Students, Symbolic Professional Support', desc: 'Students use the platform free; professionals pay a symbolic £1 on Skool; enough members cover fixed costs (~5,500 at 10% × £1 vs £550/mo).', cat: 'Hypothesis Detail', tags: 'h36 hypothesis students free professionals symbolic support £1 skool law of large numbers break even' },
         { url: '5_Symbols/cd/energy-professional-bradfield-feedback.html', title: '⚡ Energy Professional (Bradfield Centre) — "Hands-On by the End of the Day"', desc: 'In-person discovery at Cambridge Science Park: outcome-first training requirement ("hands-on at the end of the day"), continuous learning as gating condition for opportunity, positive urgency framing, and energy sector vertical.', cat: 'Discovery', tags: 'energy professional bradfield centre cambridge science park hands on at the end of the day outcome syllabus continuous learning opportunity positive urgency h1 h12 h17 h24' },
         { url: '5_Symbols/toolbox/markdown_renderer.html?src=7_Testing_Known/reports/customer-discovery-energy-professional-bradfield-v1.0.0.md', title: 'Customer Discovery Report: Energy Professional (Bradfield Centre) — "Hands-On by the End of the Day" v1.0', desc: 'Customer discovery report on Cambridge Science Park interview: outcome-first delivery requirement, kept capability over doom copy, energy sector vertical, and H1/H17/H24 mapping.', cat: 'Docs', tags: 'customer discovery report v1.0 energy professional bradfield centre cambridge science park hands on outcome kept capability h1 h12 h17 h24 report' },
         { url: '5_Symbols/toolbox/markdown_renderer.html?src=3_Simulation/Interviews/interview_energy_professional_bradfield_2026-09-22.md', title: 'Discovery Record: Energy Professional (Bradfield Centre, 2026-09-22)', desc: 'Raw discovery intake notes from in-person conversation at Bradfield Centre with female energy professional on same-day hands-on outcomes and continuous learning.', cat: 'Docs', tags: 'interview energy professional bradfield cambridge 2026-09-22 raw record transcript h1 h12 h17 h24' },
@@ -2043,6 +2061,18 @@
             { url: '5_Symbols/growth/cohort-prep.html', title: 'Cohort Prep · Badges', emoji: '🏅' },
             { url: '5_Symbols/hypotheses/hyp-h30.html', title: 'H30 Delivery Pilot Roadmap', emoji: '🚀' },
             { url: '5_Symbols/hypotheses/hyp-h34.html', title: 'H34 Co-Production', emoji: '🎬' }
+        ],
+        '5_Symbols/hypotheses/hyp-h36.html': [
+            { url: '5_Symbols/reports/november-2026-business-update.html', title: 'November 2026 Report', emoji: '📅' },
+            { url: '5_Symbols/bmc/bmc-revenue-streams.html', title: 'Revenue Streams', emoji: '💵' },
+            { url: '5_Symbols/hypotheses/hyp-h5.html', title: 'H5 Cohorts', emoji: '📅' },
+            { url: '5_Symbols/hypotheses/hyp-h17.html', title: 'H17 Onsite Cambridge', emoji: '🏫' }
+        ],
+        '5_Symbols/reports/november-2026-business-update.html': [
+            { url: '5_Symbols/bmc/business-model-canvas.html', title: 'Business Model Canvas', emoji: '🖼️' },
+            { url: '5_Symbols/hypotheses/hyp-h36.html', title: 'H36 Students Free', emoji: '🎓' },
+            { url: '5_Symbols/bmc/bmc-cost-structure.html', title: 'Cost Structure', emoji: '💰' },
+            { url: '5_Symbols/reports/reports-hub.html', title: 'Reports Hub', emoji: '📚' }
         ],
         '5_Symbols/growth/cohort-prep.html': [
             { url: '5_Symbols/hypotheses/hyp-h35.html', title: 'H35 Badge Ladder', emoji: '🏅' },

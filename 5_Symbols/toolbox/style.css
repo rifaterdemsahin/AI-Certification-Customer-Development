@@ -237,6 +237,16 @@ header {
     border: 1px solid rgba(236, 72, 153, 0.3) !important;
 }
 
+.nav-reports:hover, .nav-reports:focus {
+    color: #a5b4fc !important;
+    background-color: rgba(99, 102, 241, 0.08) !important;
+}
+.nav-reports.active {
+    color: #a5b4fc !important;
+    background-color: rgba(99, 102, 241, 0.12) !important;
+    border: 1px solid rgba(99, 102, 241, 0.3) !important;
+}
+
 .nav-docs:hover, .nav-docs:focus {
     color: #e5e7eb !important;
     background-color: rgba(156, 163, 175, 0.08) !important;

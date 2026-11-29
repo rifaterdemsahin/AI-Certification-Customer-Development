@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>November 2026 Business Update | Reports</title>
+    <link rel="stylesheet" href="../toolbox/style.css">
+    <style>
+        .ledger { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.92rem; }
+        .ledger th { padding: 0.75rem 0.5rem; border-bottom: 2px solid var(--border-color); color: var(--text-primary); }
+        .ledger td { padding: 0.75rem 0.5rem; border-bottom: 1px solid var(--border-color); color: var(--text-secondary); vertical-align: top; }
+        .ledger tr.total td { color: var(--text-primary); font-weight: 700; border-bottom: none; }
+        .num { text-align: right; white-space: nowrap; }
+        .in { color: var(--color-success) !important; }
+        .out { color: #f87171 !important; }
+        .chart-wrap { overflow-x: auto; }
+        .chart-wrap svg { width: 100%; min-width: 320px; height: auto; display: block; }
+        .learn-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+        .learn-card { border: 1px solid var(--border-color); border-radius: 12px; padding: 1.1rem; background: var(--bg-card); }
+        .learn-card h3 { font-size: 1rem; margin-bottom: 0.4rem; color: var(--text-primary); }
+        .learn-card p { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.5; margin: 0; }
+        .ledger-scroll { overflow-x: auto; }
+    </style>
+</head>
+<body>
+    <div id="site-header"></div>
+
+    <main class="container">
+
+        <a href="reports-hub.html" style="color: var(--text-secondary); text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; margin-bottom: 1.5rem; font-weight: 500;">
+            &larr; Back to Reports
+        </a>
+
+        <div class="card animate-fade-in" style="margin-bottom: 2.5rem; border-left: 5px solid var(--color-primary);">
+            <span class="badge">📅 Monthly Report &middot; November 2026</span>
+            <h1 style="font-family: var(--font-heading); font-size: 2.25rem; margin: 0.75rem 0 1rem;">November 2026 Business Model Update</h1>
+            <p style="color: var(--text-secondary); font-size: 1.02rem; line-height: 1.6; max-width: 900px;">
+                The first month with real money on both sides of the ledger. Cambridge onsite seminars sold tickets on Eventbrite, a handful of professionals pay a symbolic £1 on Skool, and the first members have started collecting certificates. Costs are still higher than income, so the business stays a side project funded by Erdem's contract work. The biggest change: <strong>students now use the platform for free.</strong>
+            </p>
+            <ul class="info-list">
+                <li><strong>Report date:</strong> 29 November 2026 (founder update)</li>
+                <li><strong>Stage:</strong> Stage 1 Discovery &rarr; early Stage 2 Validation evidence</li>
+                <li><strong>Operating mode:</strong> Side business next to a full-time contract role</li>
+                <li><strong>Source doc:</strong> <a href="../toolbox/markdown_renderer.html?src=7_Testing_Known/reports/november-2026-business-update-v1.0.0.md" style="color: var(--color-primary);">november-2026-business-update-v1.0.0.md</a></li>
+                <li><strong>Hypotheses touched:</strong> <a href="../hypotheses/hyp-h36.html" style="color: var(--color-primary);">H36 (new)</a>, <a href="../hypotheses/hyp-h17.html" style="color: var(--color-primary);">H17</a>, <a href="../hypotheses/hyp-h5.html" style="color: var(--color-primary);">H5</a>, <a href="../hypotheses/hyp-h9.html" style="color: var(--color-primary);">H9</a>, <a href="../hypotheses/hyp-h2.html" style="color: var(--color-primary);">H2</a>, <a href="../hypotheses/hyp-h8.html" style="color: var(--color-primary);">H8</a>, <a href="../hypotheses/hyp-h33.html" style="color: var(--color-primary);">H33</a>, <a href="../hypotheses/hyp-h34.html" style="color: var(--color-primary);">H34</a></li>
+            </ul>
+        </div>
+
+        <!-- Headline numbers -->
+        <section class="content-section animate-fade-in">
+            <h2 class="section-title">📊 Headline Numbers</h2>
+            <div class="metrics-grid">
+                <div class="metric-card"><div class="metric-val">£200</div><div class="metric-lbl">Eventbrite: 10 tickets × £20 (Cambridge onsite)</div></div>
+                <div class="metric-card"><div class="metric-val">5 / 50</div><div class="metric-lbl">Skool members paying £1/mo (10%)</div></div>
+                <div class="metric-card"><div class="metric-val">~£550</div><div class="metric-lbl">Monthly fixed cost (storage + AI)</div></div>
+                <div class="metric-card"><div class="metric-val">$3</div><div class="metric-lbl">Cost to generate one video</div></div>
+                <div class="metric-card"><div class="metric-val">600+</div><div class="metric-lbl">Views on the first generated video</div></div>
+                <div class="metric-card"><div class="metric-val">10%</div><div class="metric-lbl">Cambridge students who joined the paid course</div></div>
+            </div>
+        </section>
+
+        <!-- Ledger -->
+        <section class="content-section animate-fade-in">
+            <h2 class="section-title">💷 Money In vs. Money Out</h2>
+            <div class="card">
+                <div class="ledger-scroll">
+                <table class="ledger">
+                    <thead>
+                        <tr><th>Line</th><th>Detail</th><th class="num">Amount</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Eventbrite tickets</td><td>10 people paid £20 for Cambridge onsite sessions (gross, before Eventbrite fees)</td><td class="num in">+£200</td></tr>
+                        <tr><td>Skool symbolic support</td><td>5 of 50 members pay £1 on the professional tier, monthly</td><td class="num in">+£5 / mo</td></tr>
+                        <tr><td>Storage</td><td>Equipment storage unit (was listed at £500/mo)</td><td class="num out">&minus;£450 / mo</td></tr>
+                        <tr><td>AI inference</td><td>Claude / Gemini / generation APIs</td><td class="num out">&minus;£100 / mo</td></tr>
+                        <tr><td>Room hire</td><td>Per onsite session room</td><td class="num out">&minus;$30 / room</td></tr>
+                        <tr><td>Video generation</td><td>Per generated video</td><td class="num out">&minus;$3 / video (approx.)</td></tr>
+                        <tr class="total"><td>Fixed monthly gap</td><td>£205 in vs. £550 fixed out, before rooms and videos</td><td class="num out">≈ &minus;£345</td></tr>
+                    </tbody>
+                </table>
+                </div>
+                <p style="color: var(--text-secondary); font-size: 0.88rem; margin-top: 1rem;">
+                    The Eventbrite £200 is the total from the Cambridge sessions so far, not a repeating monthly number. Two £20 tickets pay for one $30 room, so each seminar covers its own room. What is not covered yet is the fixed £550/mo for storage and AI. Erdem's contract income pays that gap.
+                </p>
+            </div>
+
+            <!-- Visual: inflow vs outflow bars -->
+            <div class="card chart-wrap" style="margin-top: 1.25rem;">
+                <h3 style="font-size: 1.05rem; margin-bottom: 0.75rem;">Inflow vs. fixed outflow (GBP, November 2026)</h3>
+                <svg viewBox="0 0 640 230" role="img" aria-label="Bar chart: Eventbrite £200 and Skool £5 inflow against storage £450 and AI inference £100 outflow">
+                    <g font-family="Inter, system-ui, sans-serif" font-size="13">
+                        <line x1="150" y1="20" x2="150" y2="200" stroke="currentColor" stroke-opacity="0.25"/>
+                        <!-- scale: £1 = 0.9px -->
+                        <text x="140" y="45" text-anchor="end" fill="currentColor" fill-opacity="0.8">Eventbrite</text>
+                        <rect x="150" y="30" width="180" height="22" rx="4" fill="#10b981"/>
+                        <text x="338" y="46" fill="currentColor">£200</text>
+
+                        <text x="140" y="80" text-anchor="end" fill="currentColor" fill-opacity="0.8">Skool £1 × 5</text>
+                        <rect x="150" y="65" width="4.5" height="22" rx="2" fill="#10b981"/>
+                        <text x="162" y="81" fill="currentColor">£5</text>
+
+                        <text x="140" y="125" text-anchor="end" fill="currentColor" fill-opacity="0.8">Storage</text>
+                        <rect x="150" y="110" width="405" height="22" rx="4" fill="#ef4444"/>
+                        <text x="563" y="126" fill="currentColor">£450</text>
+
+                        <text x="140" y="160" text-anchor="end" fill="currentColor" fill-opacity="0.8">AI inference</text>
+                        <rect x="150" y="145" width="90" height="22" rx="4" fill="#ef4444"/>
+                        <text x="248" y="161" fill="currentColor">£100</text>
+
+                        <text x="20" y="215" fill="currentColor" fill-opacity="0.6" font-size="12">Per use, not shown: rooms $30 each (covered by tickets), videos ~$3 each.</text>
+                    </g>
+                </svg>
+            </div>
+        </section>
+
+        <!-- Funnel -->
+        <section class="content-section animate-fade-in">
+            <h2 class="section-title">🧭 Who Pays and Who Doesn't</h2>
+            <div class="card chart-wrap">
+                <svg viewBox="0 0 640 210" role="img" aria-label="Two funnels: Skool 50 members to 5 paying £1; Cambridge students 10 percent joined the course, then the course was made free for students">
+                    <g font-family="Inter, system-ui, sans-serif" font-size="13">
+                        <text x="20" y="22" fill="currentColor" font-weight="700">Skool (professionals)</text>
+                        <rect x="20" y="35" width="280" height="34" rx="6" fill="#06b6d4" fill-opacity="0.35" stroke="#06b6d4"/>
+                        <text x="160" y="57" text-anchor="middle" fill="currentColor">50 members</text>
+                        <rect x="104" y="80" width="112" height="34" rx="6" fill="#10b981" fill-opacity="0.45" stroke="#10b981"/>
+                        <text x="160" y="102" text-anchor="middle" fill="currentColor">5 pay £1 / mo</text>
+                        <text x="160" y="140" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-size="12">Symbolic support, not cohort revenue</text>
+
+                        <text x="340" y="22" fill="currentColor" font-weight="700">Cambridge (students)</text>
+                        <rect x="340" y="35" width="280" height="34" rx="6" fill="#6366f1" fill-opacity="0.35" stroke="#6366f1"/>
+                        <text x="480" y="57" text-anchor="middle" fill="currentColor">Students at onsite seminars</text>
+                        <rect x="452" y="80" width="56" height="34" rx="6" fill="#f59e0b" fill-opacity="0.45" stroke="#f59e0b"/>
+                        <text x="480" y="102" text-anchor="middle" fill="currentColor">10%</text>
+                        <text x="480" y="140" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-size="12">90% were left out by price</text>
+                        <rect x="380" y="155" width="200" height="34" rx="6" fill="#10b981" fill-opacity="0.25" stroke="#10b981" stroke-dasharray="5 4"/>
+                        <text x="480" y="177" text-anchor="middle" fill="currentColor">Decision: free for students</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="spec-box" style="margin-top: 1.25rem; border-left-color: var(--color-success);">
+                <div class="spec-title">Decision: the platform is free for students</div>
+                <div class="spec-desc">Only about 10% of Cambridge students joined the paid course. Erdem saw that the rest were being left out because of price, so students now get the platform for free. Professionals are asked to support it with a small symbolic payment. The bet is the <strong>law of large numbers</strong>: many small £1 supporters on Skool, rather than a few big buyers. This is a new falsifiable claim, tracked as <a href="../hypotheses/hyp-h36.html" style="color: var(--color-primary);">H36</a>.</div>
+            </div>
+            <div class="spec-box" style="margin-top: 1rem; border-left-color: var(--color-warning);">
+                <div class="spec-title">What the law of large numbers has to deliver</div>
+                <div class="spec-desc">At today's rate (10% of members pay £1), covering the £550/mo fixed cost needs about <strong>5,500 Skool members</strong> (£550 &divide; £1 &divide; 10%). Today there are 50, so this model has to grow about 110x before it pays its own way. Until then, Eventbrite seminars and contract income carry the cost. $0 and $1 joins are still <em>not</em> paid enrollments for the $10k gate (H5 / H9).</div>
+            </div>
+        </section>
+
+        <!-- Traction -->
+        <section class="content-section animate-fade-in">
+            <h2 class="section-title">🏅 Traction Signals</h2>
+            <div class="learn-grid">
+                <div class="learn-card">
+                    <h3>🎓 Certificates started with Sude</h3>
+                    <p>Members have started collecting certificates, and Sude was the first. This is the first outcome evidence for <a href="../hypotheses/hyp-h8.html" style="color: var(--color-primary);">H8</a>. It is not a pass guarantee, and one person is not yet a pattern.</p>
+                </div>
+                <div class="learn-card">
+                    <h3>🎬 First $3 video passed 600 views</h3>
+                    <p>The first generated video cost about $3 and passed 600 YouTube views. That is cheap reach for <a href="../hypotheses/hyp-h2.html" style="color: var(--color-primary);">H2</a>, though still far from the 1,000x subscriber goal (H13).</p>
+                </div>
+                <div class="learn-card">
+                    <h3>🎟️ Eventbrite = paid seminars + feedback</h3>
+                    <p>10 paid tickets at £20 is the first onsite cash for <a href="../hypotheses/hyp-h17.html" style="color: var(--color-primary);">H17</a>. Eventbrite also turned out to be a good way to collect feedback during the seminars.</p>
+                </div>
+                <div class="learn-card">
+                    <h3>💙 Professionals support symbolically</h3>
+                    <p>5 of 50 Skool members (10%) pay £1/mo on the professional tier. They are supporting the mission, not buying a cohort. See <a href="../hypotheses/hyp-h36.html" style="color: var(--color-primary);">H36</a>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="content-section animate-fade-in">
+            <h2 class="section-title">🛠️ What Erdem Learned This Month</h2>
+            <div class="learn-grid">
+                <div class="learn-card"><h3>⏱️ GSAP</h3><p>Learned GSAP for animation timing, so motion lines up with the voiceover.</p></div>
+                <div class="learn-card"><h3>🎞️ Remotion</h3><p>Builds course videos from code, so a lesson can be re-rendered when the content changes.</p></div>
+                <div class="learn-card"><h3>🧩 HyperFrames</h3><p>Used together with Remotion to put course video frames together.</p></div>
+                <div class="learn-card"><h3>🎟️ Eventbrite feedback</h3><p>Seminars run through Eventbrite gave good, structured feedback straight from attendees.</p></div>
+            </div>
+        </section>
+
+        <!-- Legal & entity -->
+        <section class="content-section animate-fade-in">
+            <h2 class="section-title">🏛️ Company Structure</h2>
+            <div class="card">
+                <ul class="emoji-list">
+                    <li><span class="emoji">⏳</span><span style="color: var(--text-secondary);"><strong>Old company:</strong> still being liquidated. New activity should not run through it.</span></li>
+                    <li><span class="emoji">🧾</span><span style="color: var(--text-secondary);"><strong>New entity: sole trader.</strong> The new business can start as a sole trader. That makes it simple to pay community members who help during video shoots.</span></li>
+                    <li><span class="emoji">🏦</span><span style="color: var(--text-secondary);"><strong>Mettle account (being considered):</strong> Erdem is considering opening a Mettle business account so the sole trader can run for a limited time during validation. That keeps seminar income, helper payments, and room and storage costs separate from personal money.</span></li>
+                    <li><span class="emoji">🎥</span><span style="color: var(--text-secondary);"><strong>Shooting locations: sixth form colleges.</strong> They are great places to film. Paid community helpers would assist on shoot days (links to <a href="../hypotheses/hyp-h34.html" style="color: var(--color-primary);">H34</a>, members co-producing). Filming on college grounds needs the college's permission and consent from anyone on camera.</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Founder time -->
+        <section class="content-section animate-fade-in">
+            <h2 class="section-title">⏳ Founder Time &amp; Next Steps</h2>
+            <div class="card">
+                <p style="color: var(--text-secondary); line-height: 1.6;">Erdem keeps working as a contractor and makes videos whenever he has time. That keeps the business alive while costs are higher than income, and every unpaid hour still counts against the <a href="../hypotheses/hyp-h33.html" style="color: var(--color-primary);">H33 £100k pure-time pivot</a> ledger.</p>
+                <ol style="color: var(--text-secondary); line-height: 1.7; padding-left: 1.25rem; margin-top: 0.75rem;">
+                    <li>Decide on the Mettle account and register as a sole trader, before paying the first shoot helper.</li>
+                    <li>Track Skool member count against the ~5,500 break-even line every month (H36).</li>
+                    <li>Run more Eventbrite seminars: each one pays for its room and collects feedback (H17).</li>
+                    <li>Log every new certificate after Sude's with first name only (H8).</li>
+                    <li>Keep making $3 videos with Remotion, HyperFrames, and GSAP, and track views per video (H2 / H10).</li>
+                    <li>Decide whether the £200 Eventbrite income counts toward the $10k Stage 2 gate (H9). If it does, that is about 2.5% of the gate.</li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="content-section animate-fade-in">
+            <h2 class="section-title">🔗 Related</h2>
+            <div class="card">
+                <ul class="emoji-list">
+                    <li><span class="emoji">🖼️</span><span style="color: var(--text-secondary);"><a href="../bmc/business-model-canvas.html" style="color: var(--color-primary);">Business Model Canvas</a>, updated with this report</span></li>
+                    <li><span class="emoji">💰</span><span style="color: var(--text-secondary);"><a href="../bmc/bmc-cost-structure.html" style="color: var(--color-primary);">Cost Structure</a> &middot; 💵 <a href="../bmc/bmc-revenue-streams.html" style="color: var(--color-primary);">Revenue Streams</a></span></li>
+                    <li><span class="emoji">🧪</span><span style="color: var(--text-secondary);"><a href="../dashboard/confidence-report.html" style="color: var(--color-primary);">Confidence Report</a></span></li>
+                    <li><span class="emoji">📚</span><span style="color: var(--text-secondary);"><a href="reports-hub.html" style="color: var(--color-primary);">All Reports</a></span></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container" style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem; text-align: center;">
+            <div style="display: flex; justify-content: space-between; width: 100%; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                <span class="footer-text">© 2026 AI Certification Helper. Customer Development blueprint based on Steve Blank's framework.</span>
+                <span class="footer-text">Prepared for: Rifat Erdem Sahin</span>
+            </div>
+            <span class="footer-text" style="font-size: 0.8rem; opacity: 0.85; border-top: 1px solid rgba(255,255,255,0.05); width: 100%; padding-top: 0.5rem; margin-top: 0.5rem;">
+                Latest Change: November 2026 business model update published (2026-11-29) (<a href="https://github.com/rifaterdemsahin/AI-Certification-Customer-Development/commits/main/5_Symbols/reports/november-2026-business-update.html" target="_blank" style="color: var(--color-primary); text-decoration: underline;">GitHub Page History</a> | <a href="https://rifaterdemsahin.github.io/AI-Certification-Customer-Development/5_Symbols/reports/november-2026-business-update.html" target="_blank" style="color: var(--color-primary); text-decoration: underline;">Live Page</a>)
+            </span>
+        </div>
+    </footer>
+
+    <script src="../toolbox/nav.js"></script>
+    <script src="../toolbox/main.js"></script>
+</body>
+</html>
