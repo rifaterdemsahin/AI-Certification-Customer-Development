@@ -43,7 +43,7 @@
         <!-- Section 1: Itemized Hard Cash Cost Stack -->
         <div class="spec-box animate-fade-in" style="border-left-color: #ef4444; margin-bottom: 2rem;">
             <div class="spec-title">📅 November 2026 update</div>
-            <div class="spec-desc">Fixed cost is now about <strong>£550/mo</strong> (storage £450 + AI inference £100). Per-use costs: <strong>$30 per room</strong> for onsite seminars and about <strong>$3 per generated video</strong>. Income this month is about £205 (£200 Eventbrite + £5 Skool), so there is a gap of about £345/mo, paid from contract income. The business runs on the side. Source: <a href="../reports/november-2026-business-update.html" style="color: var(--color-primary);">November 2026 Report</a>.</div>
+            <div class="spec-desc">💰 Running cost is now about <strong>£584/mo</strong>: storage £450, AI inference £100 (includes <strong>DeepInfra</strong>, which runs the <strong>300-bot enterprise framework</strong>), venue insurance <strong>£10/mo per venue</strong>, and <strong>10 videos a month</strong> at ~$3 (≈ £24). Per event: <strong>$30 room</strong> (≈ £24) + <strong>£10 taxi</strong> + <strong>£10 refreshments</strong> ≈ £44. Eventbrite takes a <strong>10% fee</strong> per ticket. Income ≈ £185/mo, so the gap is ≈ £400/mo, paid from contract income. Local Flux + Kokoro videos (<a href="../hypotheses/hyp-h37.html" style="color: var(--color-primary);">H37</a>) can remove the video line; the 12-GPU rig is a later capital cost. Tax note: as a sole trader, validation-stage losses may be set against PAYE income; profit is <em>not</em> taxed at a lower rate (see report). Source: <a href="../reports/november-2026-business-update.html" style="color: var(--color-primary);">November 2026 Report</a>.</div>
         </div>
 
         <section class="content-section animate-fade-in">
@@ -73,7 +73,7 @@
                             <td style="padding: 1rem 0.75rem; color: #a5b4fc; font-weight: 700;">~&pound;100</td>
                             <td style="padding: 1rem 0.75rem;">~&pound;1,200</td>
                             <td style="padding: 1rem 0.75rem;">
-                                <strong>Multi-agent AI ecosystem:</strong>
+                                <strong>Multi-agent AI ecosystem (now includes DeepInfra, which runs the 300-bot enterprise framework):</strong>
                                 <ul style="margin: 0.25rem 0 0 1.2rem; font-size: 0.82rem; padding: 0;">
                                     <li><strong>Claude (Anthropic API / Sonnet 3.5):</strong> Deep architectural reasoning, code generation, exam simulation, and video scripting.</li>
                                     <li><strong>Gemini (Google AI / 1.5 Pro &amp; Flash):</strong> 2M token context window for repo auditing, video transcript analysis, and multimodal ingestion.</li>
@@ -109,18 +109,39 @@
                             <td style="padding: 1rem 0.75rem;">Room for each Cambridge onsite seminar sold on Eventbrite. Two £20 tickets cover one room (Nov 2026, <a href="../hypotheses/hyp-h17.html" style="color: var(--color-primary);">H17</a>).</td>
                         </tr>
                         <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                            <td style="padding: 1rem 0.75rem;"><strong style="color: var(--text-primary);">🛡️ Venue Insurance</strong></td>
+                            <td style="padding: 1rem 0.75rem;"><span class="badge" style="background: rgba(245, 158, 11, 0.15); color: #fbbf24; border: none; margin: 0;">Per Venue</span></td>
+                            <td style="padding: 1rem 0.75rem; color: #fbbf24; font-weight: 700;">&pound;10 / venue</td>
+                            <td style="padding: 1rem 0.75rem;">&pound;120 / venue</td>
+                            <td style="padding: 1rem 0.75rem;">Insurance for each onsite venue (1 venue today: Cambridge). Grows with multi-city (<a href="../hypotheses/hyp-h18.html" style="color: var(--color-primary);">H18</a>).</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                            <td style="padding: 1rem 0.75rem;"><strong style="color: var(--text-primary);">🧾 Eventbrite Fee</strong></td>
+                            <td style="padding: 1rem 0.75rem;"><span class="badge" style="background: rgba(239, 68, 68, 0.15); color: #f87171; border: none; margin: 0;">Per Ticket</span></td>
+                            <td style="padding: 1rem 0.75rem; color: #f87171; font-weight: 700;">10%</td>
+                            <td style="padding: 1rem 0.75rem;">&pound;20 on &pound;200 so far</td>
+                            <td style="padding: 1rem 0.75rem;">Transaction fee on each £20 ticket (£2), so each ticket nets £18.</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                            <td style="padding: 1rem 0.75rem;"><strong style="color: var(--text-primary);">🚕 Taxi + 🥤 Refreshments</strong></td>
+                            <td style="padding: 1rem 0.75rem;"><span class="badge" style="background: rgba(245, 158, 11, 0.15); color: #fbbf24; border: none; margin: 0;">Per Event</span></td>
+                            <td style="padding: 1rem 0.75rem; color: #fbbf24; font-weight: 700;">&pound;10 + &pound;10 / event</td>
+                            <td style="padding: 1rem 0.75rem;">Per use</td>
+                            <td style="padding: 1rem 0.75rem;">With the $30 room, one event costs about £44, so 3 tickets break even (<a href="../reports/november-2026-business-update.html" style="color: var(--color-primary);">break-even chart</a>).</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
                             <td style="padding: 1rem 0.75rem;"><strong style="color: var(--text-primary);">🎬 Video Generation</strong></td>
                             <td style="padding: 1rem 0.75rem;"><span class="badge" style="background: rgba(6, 182, 212, 0.15); color: #67e8f9; border: none; margin: 0;">Per Video</span></td>
-                            <td style="padding: 1rem 0.75rem; color: #67e8f9; font-weight: 700;">~$3 / video</td>
+                            <td style="padding: 1rem 0.75rem; color: #67e8f9; font-weight: 700;">~$30 / mo (10 &times; $3)</td>
                             <td style="padding: 1rem 0.75rem;">Per use</td>
-                            <td style="padding: 1rem 0.75rem;">Generation cost per course or short video (Remotion + HyperFrames + GSAP pipeline). The first one passed 600 YouTube views (<a href="../hypotheses/hyp-h2.html" style="color: var(--color-primary);">H2</a>).</td>
+                            <td style="padding: 1rem 0.75rem;">10 videos a month at about $3 each (Remotion + HyperFrames + GSAP pipeline). Local Flux + Kokoro can replace this (<a href="../hypotheses/hyp-h37.html" style="color: var(--color-primary);">H37</a>). The first one passed 600 YouTube views (<a href="../hypotheses/hyp-h2.html" style="color: var(--color-primary);">H2</a>).</td>
                         </tr>
                         <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
                             <td style="padding: 1rem 0.75rem;"><strong style="color: var(--text-primary);">🤝 Shoot Helpers (planned)</strong></td>
                             <td style="padding: 1rem 0.75rem;"><span class="badge" style="background: rgba(148, 163, 184, 0.15); color: #cbd5e1; border: none; margin: 0;">Per Shoot</span></td>
                             <td style="padding: 1rem 0.75rem;">TBD</td>
                             <td style="padding: 1rem 0.75rem;">Per use</td>
-                            <td style="padding: 1rem 0.75rem;">Community members paid to help during shoots at sixth form colleges, through a new sole trader (Mettle account being considered). The old company is still in liquidation.</td>
+                            <td style="padding: 1rem 0.75rem;">Community members and Marianna paid as freelancers (invoice → Mettle) for shoots at sixth form colleges and video production. HMRC sole trader registration in progress; Mettle application started. The old company is still in liquidation.</td>
                         </tr>
                         <tr style="color: var(--text-secondary);">
                             <td style="padding: 1rem 0.75rem;"><strong style="color: var(--text-primary);">🛠️ Stage 4 Team Hires</strong></td>
@@ -175,7 +196,7 @@
                 <span class="footer-text">Prepared for: Rifat Erdem Sahin</span>
             </div>
             <span class="footer-text" style="font-size: 0.8rem; opacity: 0.85; border-top: 1px solid rgba(255,255,255,0.05); width: 100%; padding-top: 0.5rem; margin-top: 0.5rem;">
-                Latest Change: November 2026 costs: storage £450, AI £100, $30 rooms, $3 videos, planned paid shoot helpers (2026-11-29) (<a href="https://github.com/rifaterdemsahin/AI-Certification-Customer-Development/commits/main/5_Symbols/bmc/bmc-cost-structure.html" target="_blank" style="color: var(--color-primary); text-decoration: underline;">GitHub Page History</a> | <a href="https://rifaterdemsahin.github.io/AI-Certification-Customer-Development/5_Symbols/bmc/bmc-cost-structure.html" target="_blank" style="color: var(--color-primary); text-decoration: underline;">Live Page</a>)
+                Latest Change: November 2026 costs: storage £450, AI £100, $30 rooms, $3 videos, planned paid shoot helpers; v1.1 adds per-event costs, local AI plan and tax notes (2026-11-29) (<a href="https://github.com/rifaterdemsahin/AI-Certification-Customer-Development/commits/main/5_Symbols/bmc/bmc-cost-structure.html" target="_blank" style="color: var(--color-primary); text-decoration: underline;">GitHub Page History</a> | <a href="https://rifaterdemsahin.github.io/AI-Certification-Customer-Development/5_Symbols/bmc/bmc-cost-structure.html" target="_blank" style="color: var(--color-primary); text-decoration: underline;">Live Page</a>)
             </span>
         </div>
     </footer>

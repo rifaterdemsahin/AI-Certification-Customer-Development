@@ -1,5 +1,7 @@
 # November 2026 Business Model Update — v1.0.0
 
+> **Superseded by [v1.1.0](november-2026-business-update-v1.1.0.md) (2026-11-29)**
+
 **Date:** 2026-11-29
 **Source:** Founder update (Rifat Erdem Sahin, "Erdem"), typed directly into the working session.
 **Page:** [`5_Symbols/reports/november-2026-business-update.html`](../../5_Symbols/reports/november-2026-business-update.html)

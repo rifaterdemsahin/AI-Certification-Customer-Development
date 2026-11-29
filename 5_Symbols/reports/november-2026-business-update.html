@@ -8,18 +8,31 @@
     <style>
         .ledger { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.92rem; }
         .ledger th { padding: 0.75rem 0.5rem; border-bottom: 2px solid var(--border-color); color: var(--text-primary); }
-        .ledger td { padding: 0.75rem 0.5rem; border-bottom: 1px solid var(--border-color); color: var(--text-secondary); vertical-align: top; }
+        .ledger td { padding: 0.7rem 0.5rem; border-bottom: 1px solid var(--border-color); color: var(--text-secondary); vertical-align: top; }
         .ledger tr.total td { color: var(--text-primary); font-weight: 700; border-bottom: none; }
+        .ledger tr.group td { color: var(--text-primary); font-weight: 700; background: rgba(148,163,184,0.06); }
         .num { text-align: right; white-space: nowrap; }
         .in { color: var(--color-success) !important; }
         .out { color: #f87171 !important; }
         .chart-wrap { overflow-x: auto; }
         .chart-wrap svg { width: 100%; min-width: 320px; height: auto; display: block; }
+        .chart-note { color: var(--text-secondary); font-size: 0.85rem; margin-top: 0.75rem; line-height: 1.5; }
         .learn-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
         .learn-card { border: 1px solid var(--border-color); border-radius: 12px; padding: 1.1rem; background: var(--bg-card); }
         .learn-card h3 { font-size: 1rem; margin-bottom: 0.4rem; color: var(--text-primary); }
         .learn-card p { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.5; margin: 0; }
         .ledger-scroll { overflow-x: auto; }
+        .yt-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; }
+        .yt-card { display: flex; flex-direction: column; border: 1px solid var(--border-color); border-radius: 12px; overflow: hidden; background: var(--bg-card); text-decoration: none; color: inherit; transition: border-color 0.2s ease; }
+        .yt-card:hover { border-color: var(--color-primary); }
+        .yt-card img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; background: rgba(148,163,184,0.15); }
+        .yt-cap { font-size: 0.8rem; font-weight: 700; color: var(--color-primary); padding: 0.6rem 0.8rem 0; }
+        .yt-title { font-size: 0.85rem; color: var(--text-secondary); padding: 0.25rem 0.8rem 0.8rem; line-height: 1.4; }
+        .plan-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+        .plan-card { border: 1px solid var(--border-color); border-top: 4px solid var(--color-primary); border-radius: 12px; padding: 1.1rem; background: var(--bg-card); }
+        .plan-card h3 { font-size: 1rem; margin-bottom: 0.4rem; color: var(--text-primary); }
+        .plan-card p { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.5; margin: 0; }
+        .plan-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; padding: 0.15rem 0.5rem; border-radius: 999px; margin-bottom: 0.5rem; background: rgba(99,102,241,0.15); color: var(--color-primary); }
     </style>
 </head>
 <body>
@@ -32,17 +45,17 @@
         </a>
 
         <div class="card animate-fade-in" style="margin-bottom: 2.5rem; border-left: 5px solid var(--color-primary);">
-            <span class="badge">📅 Monthly Report &middot; November 2026</span>
-            <h1 style="font-family: var(--font-heading); font-size: 2.25rem; margin: 0.75rem 0 1rem;">November 2026 Business Model Update</h1>
+            <span class="badge">📅 Monthly Report &middot; November 2026 &middot; v1.1</span>
+            <h1 style="font-family: var(--font-heading); font-size: 2.25rem; margin: 0.75rem 0 1rem;">📊 November 2026 Business Model Update</h1>
             <p style="color: var(--text-secondary); font-size: 1.02rem; line-height: 1.6; max-width: 900px;">
-                The first month with real money on both sides of the ledger. Cambridge onsite seminars sold tickets on Eventbrite, a handful of professionals pay a symbolic £1 on Skool, and the first members have started collecting certificates. Costs are still higher than income, so the business stays a side project funded by Erdem's contract work. The biggest change: <strong>students now use the platform for free.</strong>
+                The first month with real money on both sides of the ledger. 🎟️ Cambridge onsite seminars sold tickets on Eventbrite, 💙 a handful of professionals pay a symbolic £1 on Skool, and 🎓 members have started collecting certificates. Costs are still higher than income, so the business stays a side project funded by Erdem's contract work. The two big moves: <strong>students now use the platform for free</strong>, and <strong>course videos can now be made locally with AI</strong> (Flux + Kokoro) to close the video gap in Skool.
             </p>
             <ul class="info-list">
-                <li><strong>Report date:</strong> 29 November 2026 (founder update)</li>
-                <li><strong>Stage:</strong> Stage 1 Discovery &rarr; early Stage 2 Validation evidence</li>
-                <li><strong>Operating mode:</strong> Side business next to a full-time contract role</li>
-                <li><strong>Source doc:</strong> <a href="../toolbox/markdown_renderer.html?src=7_Testing_Known/reports/november-2026-business-update-v1.0.0.md" style="color: var(--color-primary);">november-2026-business-update-v1.0.0.md</a></li>
-                <li><strong>Hypotheses touched:</strong> <a href="../hypotheses/hyp-h36.html" style="color: var(--color-primary);">H36 (new)</a>, <a href="../hypotheses/hyp-h17.html" style="color: var(--color-primary);">H17</a>, <a href="../hypotheses/hyp-h5.html" style="color: var(--color-primary);">H5</a>, <a href="../hypotheses/hyp-h9.html" style="color: var(--color-primary);">H9</a>, <a href="../hypotheses/hyp-h2.html" style="color: var(--color-primary);">H2</a>, <a href="../hypotheses/hyp-h8.html" style="color: var(--color-primary);">H8</a>, <a href="../hypotheses/hyp-h33.html" style="color: var(--color-primary);">H33</a>, <a href="../hypotheses/hyp-h34.html" style="color: var(--color-primary);">H34</a></li>
+                <li><strong>📅 Report date:</strong> 29 November 2026 (founder update; v1.1 adds per-event costs, the plan, and charts)</li>
+                <li><strong>🧭 Stage:</strong> Stage 1 Discovery &rarr; early Stage 2 Validation evidence</li>
+                <li><strong>⏳ Operating mode:</strong> Side business next to a full-time contract role</li>
+                <li><strong>📝 Source doc:</strong> <a href="../toolbox/markdown_renderer.html?src=7_Testing_Known/reports/november-2026-business-update-v1.1.0.md" style="color: var(--color-primary);">november-2026-business-update-v1.1.0.md</a></li>
+                <li><strong>🧪 Hypotheses touched:</strong> <a href="../hypotheses/hyp-h37.html" style="color: var(--color-primary);">H37 (new)</a>, <a href="../hypotheses/hyp-h36.html" style="color: var(--color-primary);">H36 (new)</a>, <a href="../hypotheses/hyp-h17.html" style="color: var(--color-primary);">H17</a>, <a href="../hypotheses/hyp-h18.html" style="color: var(--color-primary);">H18</a>, <a href="../hypotheses/hyp-h5.html" style="color: var(--color-primary);">H5</a>, <a href="../hypotheses/hyp-h9.html" style="color: var(--color-primary);">H9</a>, <a href="../hypotheses/hyp-h2.html" style="color: var(--color-primary);">H2</a>, <a href="../hypotheses/hyp-h8.html" style="color: var(--color-primary);">H8</a>, <a href="../hypotheses/hyp-h30.html" style="color: var(--color-primary);">H30</a>, <a href="../hypotheses/hyp-h33.html" style="color: var(--color-primary);">H33</a>, <a href="../hypotheses/hyp-h34.html" style="color: var(--color-primary);">H34</a></li>
             </ul>
         </div>
 
@@ -50,12 +63,12 @@
         <section class="content-section animate-fade-in">
             <h2 class="section-title">📊 Headline Numbers</h2>
             <div class="metrics-grid">
-                <div class="metric-card"><div class="metric-val">£200</div><div class="metric-lbl">Eventbrite: 10 tickets × £20 (Cambridge onsite)</div></div>
-                <div class="metric-card"><div class="metric-val">5 / 50</div><div class="metric-lbl">Skool members paying £1/mo (10%)</div></div>
-                <div class="metric-card"><div class="metric-val">~£550</div><div class="metric-lbl">Monthly fixed cost (storage + AI)</div></div>
-                <div class="metric-card"><div class="metric-val">$3</div><div class="metric-lbl">Cost to generate one video</div></div>
-                <div class="metric-card"><div class="metric-val">600+</div><div class="metric-lbl">Views on the first generated video</div></div>
-                <div class="metric-card"><div class="metric-val">10%</div><div class="metric-lbl">Cambridge students who joined the paid course</div></div>
+                <div class="metric-card"><div class="metric-val">£180</div><div class="metric-lbl">🎟️ Eventbrite net: 10 × £20, less the 10% fee</div></div>
+                <div class="metric-card"><div class="metric-val">5 / 50</div><div class="metric-lbl">💙 Skool members paying £1/mo (10%)</div></div>
+                <div class="metric-card"><div class="metric-val">£584</div><div class="metric-lbl">🏠 Monthly running cost (storage + AI + insurance + 10 videos)</div></div>
+                <div class="metric-card"><div class="metric-val">£44</div><div class="metric-lbl">🚕 Cost per event (room + taxi + refreshments)</div></div>
+                <div class="metric-card"><div class="metric-val">3</div><div class="metric-lbl">⚖️ Tickets per event to break even</div></div>
+                <div class="metric-card"><div class="metric-val">10 / mo</div><div class="metric-lbl">🎬 Videos generated (~$3 each); first passed 600+ views</div></div>
             </div>
         </section>
 
@@ -69,64 +82,152 @@
                         <tr><th>Line</th><th>Detail</th><th class="num">Amount</th></tr>
                     </thead>
                     <tbody>
-                        <tr><td>Eventbrite tickets</td><td>10 people paid £20 for Cambridge onsite sessions (gross, before Eventbrite fees)</td><td class="num in">+£200</td></tr>
-                        <tr><td>Skool symbolic support</td><td>5 of 50 members pay £1 on the professional tier, monthly</td><td class="num in">+£5 / mo</td></tr>
-                        <tr><td>Storage</td><td>Equipment storage unit (was listed at £500/mo)</td><td class="num out">&minus;£450 / mo</td></tr>
-                        <tr><td>AI inference</td><td>Claude / Gemini / generation APIs</td><td class="num out">&minus;£100 / mo</td></tr>
-                        <tr><td>Room hire</td><td>Per onsite session room</td><td class="num out">&minus;$30 / room</td></tr>
-                        <tr><td>Video generation</td><td>Per generated video</td><td class="num out">&minus;$3 / video (approx.)</td></tr>
-                        <tr class="total"><td>Fixed monthly gap</td><td>£205 in vs. £550 fixed out, before rooms and videos</td><td class="num out">≈ &minus;£345</td></tr>
+                        <tr class="group"><td colspan="3">💚 Money in</td></tr>
+                        <tr><td>🎟️ Eventbrite tickets</td><td>10 people paid £20 for Cambridge onsite sessions (gross, total to date)</td><td class="num in">+£200</td></tr>
+                        <tr><td>🧾 Eventbrite fee</td><td>10% transaction fee on each ticket (£2 per £20)</td><td class="num out">&minus;£20</td></tr>
+                        <tr><td>💙 Skool symbolic support</td><td>5 of 50 members pay £1 on the professional tier, monthly</td><td class="num in">+£5 / mo</td></tr>
+                        <tr class="group"><td colspan="3">🏠 Monthly running costs</td></tr>
+                        <tr><td>📦 Storage</td><td>Equipment storage unit (was £500/mo); planned home of the GPU rig</td><td class="num out">&minus;£450 / mo</td></tr>
+                        <tr><td>🤖 AI inference</td><td>Includes <strong>DeepInfra</strong>, which runs the <strong>300-bot framework</strong> (the enterprise product), plus Claude / Gemini</td><td class="num out">&minus;£100 / mo</td></tr>
+                        <tr><td>🛡️ Venue insurance</td><td>£10 per month for each venue (1 venue today: Cambridge)</td><td class="num out">&minus;£10 / mo / venue</td></tr>
+                        <tr><td>🎬 Video generation</td><td>10 videos a month at about $3 each (cloud, today); local Flux + Kokoro can replace this (H37)</td><td class="num out">&minus;~$30 / mo (≈ £24)</td></tr>
+                        <tr class="group"><td colspan="3">🎪 Per-event costs</td></tr>
+                        <tr><td>🏫 Room hire</td><td>$30 per room (about £24)</td><td class="num out">&minus;$30 / event</td></tr>
+                        <tr><td>🚕 Taxi</td><td>Getting kit and founder to the venue</td><td class="num out">&minus;£10 / event</td></tr>
+                        <tr><td>🥤 Refreshments</td><td>Drinks and snacks for attendees</td><td class="num out">&minus;£10 / event</td></tr>
+                        <tr class="total"><td>📉 Monthly gap</td><td>£185 net in vs. £584 running cost out, before per-event costs</td><td class="num out">≈ &minus;£400</td></tr>
                     </tbody>
                 </table>
                 </div>
-                <p style="color: var(--text-secondary); font-size: 0.88rem; margin-top: 1rem;">
-                    The Eventbrite £200 is the total from the Cambridge sessions so far, not a repeating monthly number. Two £20 tickets pay for one $30 room, so each seminar covers its own room. What is not covered yet is the fixed £550/mo for storage and AI. Erdem's contract income pays that gap.
-                </p>
+                <p class="chart-note">The Eventbrite £200 is the total from the Cambridge sessions so far, not a repeating monthly number. After the 10% fee each ticket brings in £18. One event costs about £44 (room, taxi, refreshments), so <strong>3 tickets cover an event</strong>. The £584/mo running cost is not covered yet; Erdem's contract income pays that gap.</p>
             </div>
 
-            <!-- Visual: inflow vs outflow bars -->
             <div class="card chart-wrap" style="margin-top: 1.25rem;">
-                <h3 style="font-size: 1.05rem; margin-bottom: 0.75rem;">Inflow vs. fixed outflow (GBP, November 2026)</h3>
-                <svg viewBox="0 0 640 230" role="img" aria-label="Bar chart: Eventbrite £200 and Skool £5 inflow against storage £450 and AI inference £100 outflow">
+                <h3 style="font-size: 1.05rem; margin-bottom: 0.75rem;">📊 Monthly money in vs. fixed money out (GBP)</h3>
+                <svg viewBox="0 0 640 260" role="img" aria-label="Bar chart: net income £185 (Eventbrite £180 plus Skool £5) against monthly costs: storage £450, AI inference £100 including DeepInfra, videos £24, insurance £10">
                     <g font-family="Inter, system-ui, sans-serif" font-size="13">
-                        <line x1="150" y1="20" x2="150" y2="200" stroke="currentColor" stroke-opacity="0.25"/>
-                        <!-- scale: £1 = 0.9px -->
-                        <text x="140" y="45" text-anchor="end" fill="currentColor" fill-opacity="0.8">Eventbrite</text>
-                        <rect x="150" y="30" width="180" height="22" rx="4" fill="#10b981"/>
-                        <text x="338" y="46" fill="currentColor">£200</text>
-
-                        <text x="140" y="80" text-anchor="end" fill="currentColor" fill-opacity="0.8">Skool £1 × 5</text>
-                        <rect x="150" y="65" width="4.5" height="22" rx="2" fill="#10b981"/>
-                        <text x="162" y="81" fill="currentColor">£5</text>
-
-                        <text x="140" y="125" text-anchor="end" fill="currentColor" fill-opacity="0.8">Storage</text>
-                        <rect x="150" y="110" width="405" height="22" rx="4" fill="#ef4444"/>
-                        <text x="563" y="126" fill="currentColor">£450</text>
-
-                        <text x="140" y="160" text-anchor="end" fill="currentColor" fill-opacity="0.8">AI inference</text>
-                        <rect x="150" y="145" width="90" height="22" rx="4" fill="#ef4444"/>
-                        <text x="248" y="161" fill="currentColor">£100</text>
-
-                        <text x="20" y="215" fill="currentColor" fill-opacity="0.6" font-size="12">Per use, not shown: rooms $30 each (covered by tickets), videos ~$3 each.</text>
+                        <line x1="150" y1="15" x2="150" y2="230" stroke="currentColor" stroke-opacity="0.25"/>
+                        <text x="140" y="38" text-anchor="end" fill="currentColor" fill-opacity="0.85">🎟️ Eventbrite (net)</text>
+                        <rect x="150" y="24" width="162" height="22" rx="4" fill="#10b981"/>
+                        <text x="320" y="40" fill="currentColor">£180</text>
+                        <text x="140" y="72" text-anchor="end" fill="currentColor" fill-opacity="0.85">💙 Skool £1 × 5</text>
+                        <rect x="150" y="58" width="4.5" height="22" rx="2" fill="#10b981"/>
+                        <text x="162" y="74" fill="currentColor">£5</text>
+                        <text x="140" y="116" text-anchor="end" fill="currentColor" fill-opacity="0.85">📦 Storage</text>
+                        <rect x="150" y="102" width="405" height="22" rx="4" fill="#ef4444"/>
+                        <text x="563" y="118" fill="currentColor">£450</text>
+                        <text x="140" y="150" text-anchor="end" fill="currentColor" fill-opacity="0.85">🤖 AI inference</text>
+                        <rect x="150" y="136" width="90" height="22" rx="4" fill="#ef4444"/>
+                        <text x="248" y="152" fill="currentColor">£100</text>
+                        <text x="140" y="184" text-anchor="end" fill="currentColor" fill-opacity="0.85">🎬 10 videos</text>
+                        <rect x="150" y="170" width="21.6" height="22" rx="2" fill="#ef4444"/>
+                        <text x="179" y="186" fill="currentColor">£24 (~$30)</text>
+                        <text x="140" y="218" text-anchor="end" fill="currentColor" fill-opacity="0.85">🛡️ Insurance</text>
+                        <rect x="150" y="204" width="9" height="22" rx="2" fill="#ef4444"/>
+                        <text x="167" y="220" fill="currentColor">£10 / venue</text>
+                        <text x="20" y="252" fill="currentColor" fill-opacity="0.6" font-size="12">Scale: £1 = 0.9 px. Per-event costs (£44 each) are in the break-even charts below.</text>
                     </g>
                 </svg>
             </div>
         </section>
 
-        <!-- Funnel -->
+        <!-- Break-even -->
+        <section class="content-section animate-fade-in">
+            <h2 class="section-title">⚖️ Break-Even Charts</h2>
+            <div class="card chart-wrap">
+                <h3 style="font-size: 1.05rem; margin-bottom: 0.75rem;">🎪 Profit per event by tickets sold</h3>
+                <svg viewBox="0 0 640 300" role="img" aria-label="Line chart: profit per event equals £18 per ticket minus £44 event cost; break-even at about 2.4 tickets, so 3 tickets">
+                    <g font-family="Inter, system-ui, sans-serif">
+<line x1="60" y1="241.5" x2="610" y2="241.5" stroke="currentColor" stroke-opacity="0.12"/>
+<text x="52" y="245.5" text-anchor="end" font-size="11" fill="currentColor" fill-opacity="0.65">£-50</text>
+<line x1="60" y1="199.2" x2="610" y2="199.2" stroke="currentColor" stroke-opacity="0.45"/>
+<text x="52" y="203.2" text-anchor="end" font-size="11" fill="currentColor" fill-opacity="0.65">£0</text>
+<line x1="60" y1="156.9" x2="610" y2="156.9" stroke="currentColor" stroke-opacity="0.12"/>
+<text x="52" y="160.9" text-anchor="end" font-size="11" fill="currentColor" fill-opacity="0.65">£50</text>
+<line x1="60" y1="114.6" x2="610" y2="114.6" stroke="currentColor" stroke-opacity="0.12"/>
+<text x="52" y="118.6" text-anchor="end" font-size="11" fill="currentColor" fill-opacity="0.65">£100</text>
+<line x1="60" y1="72.3" x2="610" y2="72.3" stroke="currentColor" stroke-opacity="0.12"/>
+<text x="52" y="76.3" text-anchor="end" font-size="11" fill="currentColor" fill-opacity="0.65">£150</text>
+<line x1="60" y1="30.0" x2="610" y2="30.0" stroke="currentColor" stroke-opacity="0.12"/>
+<text x="52" y="34.0" text-anchor="end" font-size="11" fill="currentColor" fill-opacity="0.65">£200</text>
+<text x="60.0" y="268" text-anchor="middle" font-size="11" fill="currentColor" fill-opacity="0.65">0</text>
+<text x="151.7" y="268" text-anchor="middle" font-size="11" fill="currentColor" fill-opacity="0.65">2</text>
+<text x="243.3" y="268" text-anchor="middle" font-size="11" fill="currentColor" fill-opacity="0.65">4</text>
+<text x="335.0" y="268" text-anchor="middle" font-size="11" fill="currentColor" fill-opacity="0.65">6</text>
+<text x="426.7" y="268" text-anchor="middle" font-size="11" fill="currentColor" fill-opacity="0.65">8</text>
+<text x="518.3" y="268" text-anchor="middle" font-size="11" fill="currentColor" fill-opacity="0.65">10</text>
+<text x="610.0" y="268" text-anchor="middle" font-size="11" fill="currentColor" fill-opacity="0.65">12</text>
+<text x="335.0" y="286" text-anchor="middle" font-size="11.5" fill="currentColor" fill-opacity="0.8">tickets sold per event</text>
+<rect x="60" y="199.2" width="112.0" height="50.8" fill="#ef4444" fill-opacity="0.10"/>
+<rect x="172.0" y="30.0" width="438.0" height="169.2" fill="#10b981" fill-opacity="0.06"/>
+<line x1="60.0" y1="236.5" x2="610.0" y2="53.7" stroke="#6366f1" stroke-width="3"/>
+<line x1="172.0" y1="30.0" x2="172.0" y2="250.0" stroke="#f59e0b" stroke-dasharray="5 4"/>
+<circle cx="172.0" cy="199.2" r="5" fill="#f59e0b"/>
+<text x="182.0" y="221.2" font-size="12" font-weight="700" fill="#f59e0b">break-even ≈ 2.4 → 3 tickets</text>
+<circle cx="289.2" cy="160.3" r="4.5" fill="#10b981"/>
+<text x="283.2" y="150.3" text-anchor="end" font-size="11.5" fill="currentColor">5 tickets: +£46</text>
+<circle cx="518.3" cy="84.2" r="4.5" fill="#10b981"/>
+<text x="512.3" y="74.2" text-anchor="end" font-size="11.5" fill="currentColor">10 tickets: +£136</text>
+<text x="66.0" y="252.5" font-size="11" fill="#f87171">0 tickets: −£44</text>
+                    </g>
+                </svg>
+                <p class="chart-note">Profit per event = 18 &times; tickets &minus; 44. Each ticket nets £18 after Eventbrite's 10%; each event costs £44 ($30 room &asymp; £24, £10 taxi, £10 refreshments). Insurance (£10/mo per venue) is a fixed cost, not per event.</p>
+            </div>
+
+            <div class="card chart-wrap" style="margin-top: 1.25rem;">
+                <h3 style="font-size: 1.05rem; margin-bottom: 0.75rem;">📅 Events per month needed to cover the £584 running cost</h3>
+                <svg viewBox="0 0 680 200" role="img" aria-label="Bar chart: events per month needed to cover £584 monthly running cost at 5, 10, 15 and 20 tickets per event">
+                    <g font-family="Inter, system-ui, sans-serif">
+<text x="150" y="44" text-anchor="end" font-size="12.5" fill="currentColor" fill-opacity="0.85">5 tickets / event</text>
+<rect x="160" y="25" width="286" height="26" rx="4" fill="#06b6d4" fill-opacity="0.75"/>
+<text x="454" y="43" font-size="12.5" fill="currentColor"><tspan font-weight="700">13 events / mo</tspan> (+£46 each)</text>
+<text x="150" y="86" text-anchor="end" font-size="12.5" fill="currentColor" fill-opacity="0.85">10 tickets / event</text>
+<rect x="160" y="67" width="110" height="26" rx="4" fill="#06b6d4" fill-opacity="0.75"/>
+<text x="278" y="85" font-size="12.5" fill="currentColor"><tspan font-weight="700">5 events / mo</tspan> (+£136 each)</text>
+<text x="150" y="128" text-anchor="end" font-size="12.5" fill="currentColor" fill-opacity="0.85">15 tickets / event</text>
+<rect x="160" y="109" width="66" height="26" rx="4" fill="#06b6d4" fill-opacity="0.75"/>
+<text x="234" y="127" font-size="12.5" fill="currentColor"><tspan font-weight="700">3 events / mo</tspan> (+£226 each)</text>
+<text x="150" y="170" text-anchor="end" font-size="12.5" fill="currentColor" fill-opacity="0.85">20 tickets / event</text>
+<rect x="160" y="151" width="44" height="26" rx="4" fill="#06b6d4" fill-opacity="0.75"/>
+<text x="212" y="169" font-size="12.5" fill="currentColor"><tspan font-weight="700">2 events / mo</tspan> (+£316 each)</text>
+                    </g>
+                </svg>
+                <p class="chart-note">With small rooms (5 tickets) the business would need 13 events a month to pay its running costs. That is not realistic next to a contract job. At 10 tickets it drops to 5, and at 20 tickets to 2. <strong>Fuller rooms beat more rooms</strong>, which is why multi-city onsite (one well-filled event per city) is on the plan.</p>
+            </div>
+
+            <div class="card chart-wrap" style="margin-top: 1.25rem;">
+                <h3 style="font-size: 1.05rem; margin-bottom: 0.75rem;">👥 The law of large numbers: Skool members needed (H36)</h3>
+                <svg viewBox="0 0 640 200" role="img" aria-label="Bar chart: 50 Skool members today versus about 5,840 needed to cover £584 at 10 percent times £1, or 5,600 if local video generation removes the £24 video cost">
+                    <g font-family="Inter, system-ui, sans-serif" font-size="13">
+                        <text x="200" y="40" text-anchor="end" fill="currentColor" fill-opacity="0.85">👥 Members today</text>
+                        <rect x="210" y="26" width="5" height="22" rx="2" fill="#10b981"/>
+                        <text x="223" y="42" fill="currentColor"><tspan font-weight="700">50</tspan></text>
+                        <text x="200" y="88" text-anchor="end" fill="currentColor" fill-opacity="0.85">🎯 Needed now</text>
+                        <rect x="210" y="74" width="409" height="22" rx="4" fill="#f59e0b"/>
+                        <text x="216" y="90" fill="#111827" font-weight="700">≈ 5,840 (£584 ÷ £1 ÷ 10%)</text>
+                        <text x="200" y="136" text-anchor="end" fill="currentColor" fill-opacity="0.85">🖥️ Local videos</text>
+                        <rect x="210" y="122" width="392" height="22" rx="4" fill="#6366f1"/>
+                        <text x="216" y="138" fill="#ffffff" font-weight="700">5,600 (videos made locally)</text>
+                        <text x="20" y="172" fill="currentColor" fill-opacity="0.6" font-size="12">Scale: 1,000 members = 70 px. The local line is a target, not a measurement (H37).</text>
+                        <text x="20" y="188" fill="currentColor" fill-opacity="0.6" font-size="12">The £100 AI bill stays: DeepInfra runs the 300-bot enterprise product.</text>
+                    </g>
+                </svg>
+            </div>
+        </section>
+
+        <!-- Who pays -->
         <section class="content-section animate-fade-in">
             <h2 class="section-title">🧭 Who Pays and Who Doesn't</h2>
             <div class="card chart-wrap">
                 <svg viewBox="0 0 640 210" role="img" aria-label="Two funnels: Skool 50 members to 5 paying £1; Cambridge students 10 percent joined the course, then the course was made free for students">
                     <g font-family="Inter, system-ui, sans-serif" font-size="13">
-                        <text x="20" y="22" fill="currentColor" font-weight="700">Skool (professionals)</text>
+                        <text x="20" y="22" fill="currentColor" font-weight="700">💼 Skool (professionals)</text>
                         <rect x="20" y="35" width="280" height="34" rx="6" fill="#06b6d4" fill-opacity="0.35" stroke="#06b6d4"/>
                         <text x="160" y="57" text-anchor="middle" fill="currentColor">50 members</text>
                         <rect x="104" y="80" width="112" height="34" rx="6" fill="#10b981" fill-opacity="0.45" stroke="#10b981"/>
                         <text x="160" y="102" text-anchor="middle" fill="currentColor">5 pay £1 / mo</text>
                         <text x="160" y="140" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-size="12">Symbolic support, not cohort revenue</text>
-
-                        <text x="340" y="22" fill="currentColor" font-weight="700">Cambridge (students)</text>
+                        <text x="340" y="22" fill="currentColor" font-weight="700">🎓 Cambridge (students)</text>
                         <rect x="340" y="35" width="280" height="34" rx="6" fill="#6366f1" fill-opacity="0.35" stroke="#6366f1"/>
                         <text x="480" y="57" text-anchor="middle" fill="currentColor">Students at onsite seminars</text>
                         <rect x="452" y="80" width="56" height="34" rx="6" fill="#f59e0b" fill-opacity="0.45" stroke="#f59e0b"/>
@@ -138,12 +239,8 @@
                 </svg>
             </div>
             <div class="spec-box" style="margin-top: 1.25rem; border-left-color: var(--color-success);">
-                <div class="spec-title">Decision: the platform is free for students</div>
-                <div class="spec-desc">Only about 10% of Cambridge students joined the paid course. Erdem saw that the rest were being left out because of price, so students now get the platform for free. Professionals are asked to support it with a small symbolic payment. The bet is the <strong>law of large numbers</strong>: many small £1 supporters on Skool, rather than a few big buyers. This is a new falsifiable claim, tracked as <a href="../hypotheses/hyp-h36.html" style="color: var(--color-primary);">H36</a>.</div>
-            </div>
-            <div class="spec-box" style="margin-top: 1rem; border-left-color: var(--color-warning);">
-                <div class="spec-title">What the law of large numbers has to deliver</div>
-                <div class="spec-desc">At today's rate (10% of members pay £1), covering the £550/mo fixed cost needs about <strong>5,500 Skool members</strong> (£550 &divide; £1 &divide; 10%). Today there are 50, so this model has to grow about 110x before it pays its own way. Until then, Eventbrite seminars and contract income carry the cost. $0 and $1 joins are still <em>not</em> paid enrollments for the $10k gate (H5 / H9).</div>
+                <div class="spec-title">🎓 Decision: the platform is free for students</div>
+                <div class="spec-desc">Only about 10% of Cambridge students joined the paid course. Erdem saw that the rest were being left out because of price, so students now get the platform for free. Professionals are asked to support it with a small symbolic payment. The bet is the <strong>law of large numbers</strong>: many small £1 supporters on Skool, rather than a few big buyers. Tracked as <a href="../hypotheses/hyp-h36.html" style="color: var(--color-primary);">H36</a>. $0 and £1 joins are still <em>not</em> paid enrollments for the $10k gate (H5 / H9).</div>
             </div>
         </section>
 
@@ -152,8 +249,12 @@
             <h2 class="section-title">🏅 Traction Signals</h2>
             <div class="learn-grid">
                 <div class="learn-card">
+                    <h3>🏆 Erdem: Claude Certified Developer</h3>
+                    <p>Erdem also got the Claude Certified Developer certificate himself. The founder now holds the kind of credential the community is working toward, which supports the teaching and contractor path (<a href="../hypotheses/hyp-h30.html" style="color: var(--color-primary);">H30</a>).</p>
+                </div>
+                <div class="learn-card">
                     <h3>🎓 Certificates started with Sude</h3>
-                    <p>Members have started collecting certificates, and Sude was the first. This is the first outcome evidence for <a href="../hypotheses/hyp-h8.html" style="color: var(--color-primary);">H8</a>. It is not a pass guarantee, and one person is not yet a pattern.</p>
+                    <p>Members have started collecting certificates, and Sude was the first. This is the first member outcome evidence for <a href="../hypotheses/hyp-h8.html" style="color: var(--color-primary);">H8</a>. It is not a pass guarantee, and one person is not yet a pattern.</p>
                 </div>
                 <div class="learn-card">
                     <h3>🎬 First $3 video passed 600 views</h3>
@@ -167,6 +268,228 @@
                     <h3>💙 Professionals support symbolically</h3>
                     <p>5 of 50 Skool members (10%) pay £1/mo on the professional tier. They are supporting the mission, not buying a cohort. See <a href="../hypotheses/hyp-h36.html" style="color: var(--color-primary);">H36</a>.</p>
                 </div>
+                <div class="learn-card">
+                    <h3>🤖 300-bot framework (enterprise product)</h3>
+                    <p>The enterprise product, a 300-bot framework, runs on DeepInfra. Its cost sits inside the £100/mo AI inference line. It is the B2B side of the business, separate from the free student platform.</p>
+                </div>
+                <div class="learn-card">
+                    <h3>📈 4x more uploads in November</h3>
+                    <p>12 uploads in November vs. 3 in September, with no uploads from 14 Sep to 8 Nov. November uploads gathered 1,495 views in the public feed by 29 Nov.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- YouTube trends -->
+        <section class="content-section animate-fade-in">
+            <h2 class="section-title">📺 YouTube Trend: Views per Upload</h2>
+            <div class="card chart-wrap">
+                <h3 style="font-size: 1.05rem; margin-bottom: 0.75rem;">📈 <a href="https://www.youtube.com/@RifatErdemSahin" target="_blank" rel="noopener" style="color: var(--color-primary);">@RifatErdemSahin</a>: views on the 15 latest uploads</h3>
+                <svg viewBox="0 0 640 290" role="img" aria-label="Bar chart of views on the 15 latest uploads from the Rifat Erdem Sahin channel, September to November 2026; top is the J-Curve video at 592 views">
+                    <g font-family="Inter, system-ui, sans-serif">
+<line x1="54" y1="250.0" x2="615.0" y2="250.0" stroke="currentColor" stroke-opacity="0.12"/>
+<text x="50" y="254.0" text-anchor="end" font-size="11" fill="currentColor" fill-opacity="0.6">0</text>
+<line x1="54" y1="183.3" x2="615.0" y2="183.3" stroke="currentColor" stroke-opacity="0.12"/>
+<text x="50" y="187.3" text-anchor="end" font-size="11" fill="currentColor" fill-opacity="0.6">200</text>
+<line x1="54" y1="116.7" x2="615.0" y2="116.7" stroke="currentColor" stroke-opacity="0.12"/>
+<text x="50" y="120.7" text-anchor="end" font-size="11" fill="currentColor" fill-opacity="0.6">400</text>
+<line x1="54" y1="50.0" x2="615.0" y2="50.0" stroke="currentColor" stroke-opacity="0.12"/>
+<text x="50" y="54.0" text-anchor="end" font-size="11" fill="currentColor" fill-opacity="0.6">600</text>
+<line x1="166.0" y1="40" x2="166.0" y2="250" stroke="#f59e0b" stroke-dasharray="4 4" stroke-opacity="0.8"/>
+<text x="172.0" y="50" font-size="11" fill="#f59e0b">no uploads 14 Sep – 8 Nov</text>
+<a href="https://www.youtube.com/watch?v=SFtoQKA9ZUA" target="_blank"><rect x="64.0" y="174.7" width="26" height="75.3" rx="3" fill="#94a3b8"><title>06 Sep: Unpredictable AI → production code (Module 1.1) (226 views)</title></rect></a>
+<text x="77.0" y="169.7" text-anchor="middle" font-size="10.5" fill="currentColor">226</text>
+<text x="77.0" y="264" text-anchor="middle" font-size="9.5" fill="currentColor" fill-opacity="0.7">06</text>
+<text x="77.0" y="277" text-anchor="middle" font-size="9.5" fill="currentColor" fill-opacity="0.7">Sep</text>
+<a href="https://www.youtube.com/watch?v=k9CHPa7eLoc" target="_blank"><rect x="101.0" y="231.7" width="26" height="18.3" rx="3" fill="#94a3b8"><title>12 Sep: Get AI Certified & Upgrade Your Career Fast (55 views)</title></rect></a>
+<text x="114.0" y="226.7" text-anchor="middle" font-size="10.5" fill="currentColor">55</text>
+<text x="114.0" y="264" text-anchor="middle" font-size="9.5" fill="currentColor" fill-opacity="0.7">12</text>
+<a href="https://www.youtube.com/watch?v=fJjxujMASkQ" target="_blank"><rect x="138.0" y="134.0" width="26" height="116.0" rx="3" fill="#94a3b8"><title>13 Sep: Elon Says Work Is Ending. The Data Says Otherwise. (348 views)</title></rect></a>
+<text x="151.0" y="129.0" text-anchor="middle" font-size="10.5" fill="currentColor">348</text>
+<text x="151.0" y="264" text-anchor="middle" font-size="9.5" fill="currentColor" fill-opacity="0.7">13</text>
+<a href="https://www.youtube.com/watch?v=VOtlOfpXVU8" target="_blank"><rect x="175.0" y="205.0" width="26" height="45.0" rx="3" fill="#6366f1"><title>09 Nov: Become a Delivery Pilot (135 views)</title></rect></a>
+<text x="188.0" y="200.0" text-anchor="middle" font-size="10.5" fill="currentColor">135</text>
+<text x="188.0" y="264" text-anchor="middle" font-size="9.5" fill="currentColor" fill-opacity="0.7">09</text>
+<text x="188.0" y="277" text-anchor="middle" font-size="9.5" fill="currentColor" fill-opacity="0.7">Nov</text>
+<a href="https://www.youtube.com/watch?v=s1nD2loqPso" target="_blank"><rect x="212.0" y="184.3" width="26" height="65.7" rx="3" fill="#6366f1"><title>10 Nov: Make DeepSeek work like a frontier model (197 views)</title></rect></a>
+<text x="225.0" y="179.3" text-anchor="middle" font-size="10.5" fill="currentColor">197</text>
+<text x="225.0" y="264" text-anchor="middle" font-size="9.5" fill="currentColor" fill-opacity="0.7">10</text>
+<a href="https://www.youtube.com/watch?v=wJxEb3wR9Ps" target="_blank"><rect x="249.0" y="242.3" width="26" height="7.7" rx="3" fill="#6366f1"><title>10 Nov: AI Has No Values. You Do. (23 views)</title></rect></a>
+<text x="262.0" y="237.3" text-anchor="middle" font-size="10.5" fill="currentColor">23</text>
+<text x="262.0" y="264" text-anchor="middle" font-size="9.5" fill="currentColor" fill-opacity="0.7">10</text>
+<a href="https://www.youtube.com/watch?v=rbWBJqBU1EY" target="_blank"><rect x="286.0" y="187.3" width="26" height="62.7" rx="3" fill="#6366f1"><title>11 Nov: Don't Pay $200: Give Your Cheap AI Model Glasses (188 views)</title></rect></a>
+<text x="299.0" y="182.3" text-anchor="middle" font-size="10.5" fill="currentColor">188</text>
+<text x="299.0" y="264" text-anchor="middle" font-size="9.5" fill="currentColor" fill-opacity="0.7">11</text>
+<a href="https://www.youtube.com/watch?v=fnKeTQYBHN8" target="_blank"><rect x="323.0" y="213.0" width="26" height="37.0" rx="3" fill="#6366f1"><title>11 Nov: Claude Whiteboards Missing? (111 views)</title></rect></a>
+<text x="336.0" y="208.0" text-anchor="middle" font-size="10.5" fill="currentColor">111</text>
+<text x="336.0" y="264" text-anchor="middle" font-size="9.5" fill="currentColor" fill-opacity="0.7">11</text>
+<a href="https://www.youtube.com/watch?v=8ud3AaGKtP0" target="_blank"><rect x="360.0" y="242.0" width="26" height="8.0" rx="3" fill="#6366f1"><title>15 Nov: AI Doesn't Read Words (Short) (24 views)</title></rect></a>
+<text x="373.0" y="237.0" text-anchor="middle" font-size="10.5" fill="currentColor">24</text>
+<text x="373.0" y="264" text-anchor="middle" font-size="9.5" fill="currentColor" fill-opacity="0.7">15</text>
+<a href="https://www.youtube.com/watch?v=u27o3jaoQnI" target="_blank"><rect x="397.0" y="210.0" width="26" height="40.0" rx="3" fill="#6366f1"><title>17 Nov: AI Overlay Coaches You Through Interviews (120 views)</title></rect></a>
+<text x="410.0" y="205.0" text-anchor="middle" font-size="10.5" fill="currentColor">120</text>
+<text x="410.0" y="264" text-anchor="middle" font-size="9.5" fill="currentColor" fill-opacity="0.7">17</text>
+<a href="https://www.youtube.com/watch?v=LGbDImaufGI" target="_blank"><rect x="434.0" y="245.7" width="26" height="4.3" rx="3" fill="#6366f1"><title>20 Nov: Stuck in Red Tape? (13 views)</title></rect></a>
+<text x="447.0" y="240.7" text-anchor="middle" font-size="10.5" fill="currentColor">13</text>
+<text x="447.0" y="264" text-anchor="middle" font-size="9.5" fill="currentColor" fill-opacity="0.7">20</text>
+<a href="https://www.youtube.com/watch?v=_tYzckEn6O8" target="_blank"><rect x="471.0" y="52.7" width="26" height="197.3" rx="3" fill="#10b981"><title>21 Nov: The UK Junior Dev Crash Is a J-Curve (592 views)</title></rect></a>
+<text x="484.0" y="47.7" text-anchor="middle" font-size="10.5" fill="currentColor">592</text>
+<text x="484.0" y="264" text-anchor="middle" font-size="9.5" fill="currentColor" fill-opacity="0.7">21</text>
+<a href="https://www.youtube.com/watch?v=6alMTPb2Xtk" target="_blank"><rect x="508.0" y="242.0" width="26" height="8.0" rx="3" fill="#6366f1"><title>21 Nov: Rider, Driver or Pilot? (24 views)</title></rect></a>
+<text x="521.0" y="237.0" text-anchor="middle" font-size="10.5" fill="currentColor">24</text>
+<text x="521.0" y="264" text-anchor="middle" font-size="9.5" fill="currentColor" fill-opacity="0.7">21</text>
+<a href="https://www.youtube.com/watch?v=6aq1oz-cKhQ" target="_blank"><rect x="545.0" y="232.0" width="26" height="18.0" rx="3" fill="#6366f1"><title>23 Nov: Reverse Engineer Any Video (Short) (54 views)</title></rect></a>
+<text x="558.0" y="227.0" text-anchor="middle" font-size="10.5" fill="currentColor">54</text>
+<text x="558.0" y="264" text-anchor="middle" font-size="9.5" fill="currentColor" fill-opacity="0.7">23</text>
+<a href="https://www.youtube.com/watch?v=mJn4_SS80xc" target="_blank"><rect x="582.0" y="245.3" width="26" height="4.7" rx="3" fill="#6366f1"><title>28 Nov: The 4 New Rules of the AI Economy (14 views)</title></rect></a>
+<text x="595.0" y="240.3" text-anchor="middle" font-size="10.5" fill="currentColor">14</text>
+<text x="595.0" y="264" text-anchor="middle" font-size="9.5" fill="currentColor" fill-opacity="0.7">28</text>
+                        <rect x="60" y="8" width="12" height="12" rx="2" fill="#94a3b8"/><text x="78" y="18" font-size="11" fill="currentColor" fill-opacity="0.8">September</text>
+                        <rect x="160" y="8" width="12" height="12" rx="2" fill="#6366f1"/><text x="178" y="18" font-size="11" fill="currentColor" fill-opacity="0.8">November</text>
+                        <rect x="260" y="8" width="12" height="12" rx="2" fill="#10b981"/><text x="278" y="18" font-size="11" fill="currentColor" fill-opacity="0.8">Top video (J-Curve)</text>
+                    </g>
+                </svg>
+                <p class="chart-note">Source: the channel's public YouTube feed, read on 29 Nov 2026. These counts update more slowly than YouTube Studio, so recent videos read low. September's 3 uploads have 629 views; November's 12 have 1,495. Click a bar to open the video.</p>
+            </div>
+
+            <h3 style="font-size: 1.1rem; margin: 1.5rem 0 0.75rem;">🖼️ Diagrams from the channel</h3>
+            <div class="yt-grid">
+                <a class="yt-card" href="https://www.youtube.com/watch?v=_tYzckEn6O8" target="_blank" rel="noopener">
+                    <img src="https://i.ytimg.com/vi/_tYzckEn6O8/hqdefault.jpg" alt="Thumbnail: The UK Junior Dev Crash Is a J-Curve (And Here's the Upswing)" loading="lazy" width="480" height="360">
+                    <span class="yt-cap">📈 J-curve diagram · top November upload</span>
+                    <span class="yt-title">The UK Junior Dev Crash Is a J-Curve (And Here's the Upswing)</span>
+                </a>
+                <a class="yt-card" href="https://www.youtube.com/watch?v=6alMTPb2Xtk" target="_blank" rel="noopener">
+                    <img src="https://i.ytimg.com/vi/6alMTPb2Xtk/hqdefault.jpg" alt="Thumbnail: Rider, Driver or Pilot? How Junior Devs Ship 10× Faster" loading="lazy" width="480" height="360">
+                    <span class="yt-cap">🧭 Rider → Driver → Pilot ladder</span>
+                    <span class="yt-title">Rider, Driver or Pilot? How Junior Devs Ship 10× Faster</span>
+                </a>
+                <a class="yt-card" href="https://www.youtube.com/watch?v=mJn4_SS80xc" target="_blank" rel="noopener">
+                    <img src="https://i.ytimg.com/vi/mJn4_SS80xc/hqdefault.jpg" alt="Thumbnail: The 4 New Rules of the AI Economy" loading="lazy" width="480" height="360">
+                    <span class="yt-cap">💷 $65 → $53: the AI economy rules</span>
+                    <span class="yt-title">The 4 New Rules of the AI Economy</span>
+                </a>
+                <a class="yt-card" href="https://www.youtube.com/watch?v=VOtlOfpXVU8" target="_blank" rel="noopener">
+                    <img src="https://i.ytimg.com/vi/VOtlOfpXVU8/hqdefault.jpg" alt="Thumbnail: Become a Delivery Pilot: Why AI Is Building AI" loading="lazy" width="480" height="360">
+                    <span class="yt-cap">✈️ 300 bots, 1 pilot</span>
+                    <span class="yt-title">Become a Delivery Pilot: Why AI Is Building AI</span>
+                </a>
+                <a class="yt-card" href="https://www.youtube.com/watch?v=rbWBJqBU1EY" target="_blank" rel="noopener">
+                    <img src="https://i.ytimg.com/vi/rbWBJqBU1EY/hqdefault.jpg" alt="Thumbnail: Don't Pay $200: Give Your Cheap AI Model Glasses (LSP in Kilo Code)" loading="lazy" width="480" height="360">
+                    <span class="yt-cap">🤖 Cheap model + LSP = frontier-like</span>
+                    <span class="yt-title">Don't Pay $200: Give Your Cheap AI Model Glasses (LSP in Kilo Code)</span>
+                </a>
+                <a class="yt-card" href="https://www.youtube.com/watch?v=KVKJRdkH-B8" target="_blank" rel="noopener">
+                    <img src="https://i.ytimg.com/vi/KVKJRdkH-B8/hqdefault.jpg" alt="Thumbnail: How LLMs Actually Read: Tokenization Explained" loading="lazy" width="480" height="360">
+                    <span class="yt-cap">🔤 Tokenization explainer</span>
+                    <span class="yt-title">How LLMs Actually Read: Tokenization Explained</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Local AI -->
+        <section class="content-section animate-fade-in">
+            <h2 class="section-title">🖥️ Local AI Video Studio: Close the Skool Video Gap</h2>
+            <div class="card chart-wrap">
+                <svg viewBox="0 0 680 250" role="img" aria-label="Pipeline diagram: one GPU runs Flux for images and Kokoro for voice; GSAP times the scenes, Remotion or HyperFrames renders; videos go to YouTube and fill the Skool course video gap; scale later to a 12 GPU rig in storage">
+                    <defs>
+                        <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+                    </defs>
+                    <g font-family="Inter, system-ui, sans-serif" font-size="12.5">
+                        <rect x="10" y="70" width="120" height="70" rx="10" fill="#6366f1" fill-opacity="0.18" stroke="#6366f1"/>
+                        <text x="70" y="98" text-anchor="middle" fill="currentColor" font-weight="700">🖥️ 1 local GPU</text>
+                        <text x="70" y="118" text-anchor="middle" fill="currentColor" fill-opacity="0.75" font-size="11">demo first</text>
+                        <rect x="170" y="25" width="130" height="60" rx="10" fill="#ec4899" fill-opacity="0.15" stroke="#ec4899"/>
+                        <text x="235" y="50" text-anchor="middle" fill="currentColor" font-weight="700">🎨 Flux</text>
+                        <text x="235" y="69" text-anchor="middle" fill="currentColor" fill-opacity="0.75" font-size="11">images &amp; scenes</text>
+                        <rect x="170" y="125" width="130" height="60" rx="10" fill="#06b6d4" fill-opacity="0.15" stroke="#06b6d4"/>
+                        <text x="235" y="150" text-anchor="middle" fill="currentColor" font-weight="700">🎙️ Kokoro</text>
+                        <text x="235" y="169" text-anchor="middle" fill="currentColor" fill-opacity="0.75" font-size="11">voiceover</text>
+                        <rect x="340" y="70" width="150" height="70" rx="10" fill="#f59e0b" fill-opacity="0.15" stroke="#f59e0b"/>
+                        <text x="415" y="96" text-anchor="middle" fill="currentColor" font-weight="700">⏱️ GSAP timing</text>
+                        <text x="415" y="116" text-anchor="middle" fill="currentColor" fill-opacity="0.75" font-size="11">+ Remotion / HyperFrames</text>
+                        <rect x="530" y="25" width="140" height="60" rx="10" fill="#ef4444" fill-opacity="0.15" stroke="#ef4444"/>
+                        <text x="600" y="50" text-anchor="middle" fill="currentColor" font-weight="700">📺 YouTube</text>
+                        <text x="600" y="69" text-anchor="middle" fill="currentColor" fill-opacity="0.75" font-size="11">public releases</text>
+                        <rect x="530" y="125" width="140" height="60" rx="10" fill="#10b981" fill-opacity="0.18" stroke="#10b981"/>
+                        <text x="600" y="150" text-anchor="middle" fill="currentColor" font-weight="700">🏫 Skool course</text>
+                        <text x="600" y="169" text-anchor="middle" fill="currentColor" fill-opacity="0.75" font-size="11">video gap closed</text>
+                        <path d="M130,95 L168,58" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+                        <path d="M130,115 L168,152" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+                        <path d="M300,58 L338,92" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+                        <path d="M300,152 L338,118" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+                        <path d="M490,95 L528,58" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+                        <path d="M490,115 L528,152" stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+                        <rect x="10" y="205" width="660" height="36" rx="8" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.2" stroke-dasharray="5 4"/>
+                        <text x="340" y="228" text-anchor="middle" fill="currentColor" fill-opacity="0.85">📦 Later: storage setup → 12-GPU local inference rig · 🔧 fix the Threadripper PRO 3995WX (WRX80) workstation</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="spec-box" style="margin-top: 1.25rem; border-left-color: var(--color-primary);">
+                <div class="spec-title">🎯 What this changes</div>
+                <div class="spec-desc">Erdem can now create <strong>all the videos for the course locally with AI</strong>, using <strong>Flux</strong> for images and <strong>Kokoro</strong> for voice. That closes the <strong>video gap in Skool</strong>: lessons that have text but no video yet. Local generation replaces the cloud video cost (10 videos a month at ~$3 ≈ $30/mo) and removes the per-video limit. The £100/mo AI bill mostly stays, because it includes DeepInfra running the 300-bot framework, the enterprise product. Moving that onto the 12-GPU rig later is a separate decision. The saving is a target, not a measurement yet. It is tracked as <a href="../hypotheses/hyp-h37.html" style="color: var(--color-primary);">H37</a>. Voice rule unchanged: AI voice may teach, but spoken Skool / Sunday asks stay founder-recorded.</div>
+            </div>
+        </section>
+
+        <!-- Plan -->
+        <section class="content-section animate-fade-in">
+            <h2 class="section-title">🗺️ The Plan</h2>
+            <div class="card chart-wrap" style="margin-bottom: 1.25rem;">
+                <svg viewBox="0 0 680 130" role="img" aria-label="Roadmap: 1 GPU local AI demo, then all course videos made locally, then YouTube releases and GSAP presentations, then multi-city onsite, then 12 GPU rig">
+                    <defs>
+                        <marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+                    </defs>
+                    <g font-family="Inter, system-ui, sans-serif" font-size="11.5">
+                        <line x1="30" y1="55" x2="650" y2="55" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr2)"/>
+                        <circle cx="70" cy="55" r="20" fill="#6366f1"/><text x="70" y="60" text-anchor="middle" fill="#fff" font-size="15">1</text>
+                        <text x="70" y="98" text-anchor="middle" fill="currentColor">🖥️ 1-GPU demo</text>
+                        <text x="70" y="113" text-anchor="middle" fill="currentColor" fill-opacity="0.65">local AI</text>
+                        <circle cx="200" cy="55" r="20" fill="#ec4899"/><text x="200" y="60" text-anchor="middle" fill="#fff" font-size="15">2</text>
+                        <text x="200" y="98" text-anchor="middle" fill="currentColor">🎬 Course videos</text>
+                        <text x="200" y="113" text-anchor="middle" fill="currentColor" fill-opacity="0.65">Flux + Kokoro</text>
+                        <circle cx="330" cy="55" r="20" fill="#f59e0b"/><text x="330" y="60" text-anchor="middle" fill="#fff" font-size="15">3</text>
+                        <text x="330" y="98" text-anchor="middle" fill="currentColor">📺 YouTube + GSAP</text>
+                        <text x="330" y="113" text-anchor="middle" fill="currentColor" fill-opacity="0.65">with Marianna</text>
+                        <circle cx="460" cy="55" r="20" fill="#06b6d4"/><text x="460" y="60" text-anchor="middle" fill="#fff" font-size="15">4</text>
+                        <text x="460" y="98" text-anchor="middle" fill="currentColor">🏙️ Multi-city</text>
+                        <text x="460" y="113" text-anchor="middle" fill="currentColor" fill-opacity="0.65">onsite events</text>
+                        <circle cx="590" cy="55" r="20" fill="#10b981"/><text x="590" y="60" text-anchor="middle" fill="#fff" font-size="15">5</text>
+                        <text x="590" y="98" text-anchor="middle" fill="currentColor">📦 12-GPU rig</text>
+                        <text x="590" y="113" text-anchor="middle" fill="currentColor" fill-opacity="0.65">+ fix 3995WX</text>
+                        <text x="340" y="20" text-anchor="middle" fill="currentColor" fill-opacity="0.6">Order is a suggested sequence, not dated milestones</text>
+                    </g>
+                </svg>
+            </div>
+            <div class="plan-grid">
+                <div class="plan-card" style="border-top-color: #ec4899;">
+                    <span class="plan-tag">🤝 People</span>
+                    <h3>Marianna joins video production meetings</h3>
+                    <p>Get Marianna's support in the meetings for video production, as a second set of eyes on scripts and cuts. Links to <a href="../hypotheses/hyp-h34.html" style="color: var(--color-primary);">H34</a> (members co-producing) and her existing corporate pilot thread (<a href="../hypotheses/hyp-h17.html" style="color: var(--color-primary);">H17</a>).</p>
+                </div>
+                <div class="plan-card" style="border-top-color: #ef4444;">
+                    <span class="plan-tag">📺 Release</span>
+                    <h3>Release videos on YouTube</h3>
+                    <p>Videos go out on YouTube first, then feed the Skool course. Keep tracking views per upload (chart above) and retention (<a href="../hypotheses/hyp-h2.html" style="color: var(--color-primary);">H2</a> / H10).</p>
+                </div>
+                <div class="plan-card" style="border-top-color: #f59e0b;">
+                    <span class="plan-tag">⏱️ Presentations</span>
+                    <h3>GSAP presentations + Remotion or HyperFrames</h3>
+                    <p>Presentations are built with GSAP for timing and mixed with Remotion or HyperFrames for rendering, so the same scene can be a talk, a video, or a lesson.</p>
+                </div>
+                <div class="plan-card" style="border-top-color: #06b6d4;">
+                    <span class="plan-tag">🏙️ Growth</span>
+                    <h3>Multi-city implementation</h3>
+                    <p>Repeat the Cambridge onsite format in more cities. Each city adds £10/mo venue insurance and £44 per event, and needs 3+ tickets per event to pay for itself (<a href="../hypotheses/hyp-h18.html" style="color: var(--color-primary);">H18</a>).</p>
+                </div>
+                <div class="plan-card" style="border-top-color: #6366f1;">
+                    <span class="plan-tag">🖥️ Infrastructure</span>
+                    <h3>Start with one GPU, demonstrate local AI</h3>
+                    <p>Prove the local pipeline on a single GPU before buying or wiring more. The demo itself is content: a live "local AI" lesson for Sunday and YouTube (<a href="../hypotheses/hyp-h37.html" style="color: var(--color-primary);">H37</a>).</p>
+                </div>
+                <div class="plan-card" style="border-top-color: #10b981;">
+                    <span class="plan-tag">📦 Infrastructure</span>
+                    <h3>Storage setup: 12-GPU rig + fix the 3995WX</h3>
+                    <p>Set up the storage unit as the home of a 12-GPU local inference setup, and fix the Threadripper PRO 3995WX (WRX80) workstation. Do this only after the 1-GPU demo works.</p>
+                </div>
             </div>
         </section>
 
@@ -174,9 +497,10 @@
         <section class="content-section animate-fade-in">
             <h2 class="section-title">🛠️ What Erdem Learned This Month</h2>
             <div class="learn-grid">
-                <div class="learn-card"><h3>⏱️ GSAP</h3><p>Learned GSAP for animation timing, so motion lines up with the voiceover.</p></div>
+                <div class="learn-card"><h3>⏱️ GSAP</h3><p>Animation timing, so motion lines up with the voiceover. Now also used for presentations.</p></div>
                 <div class="learn-card"><h3>🎞️ Remotion</h3><p>Builds course videos from code, so a lesson can be re-rendered when the content changes.</p></div>
-                <div class="learn-card"><h3>🧩 HyperFrames</h3><p>Used together with Remotion to put course video frames together.</p></div>
+                <div class="learn-card"><h3>🧩 HyperFrames</h3><p>An alternative to Remotion for putting course video frames together.</p></div>
+                <div class="learn-card"><h3>🎨 Flux + 🎙️ Kokoro</h3><p>Local image and voice generation, enough to make every course video locally.</p></div>
                 <div class="learn-card"><h3>🎟️ Eventbrite feedback</h3><p>Seminars run through Eventbrite gave good, structured feedback straight from attendees.</p></div>
             </div>
         </section>
@@ -188,9 +512,130 @@
                 <ul class="emoji-list">
                     <li><span class="emoji">⏳</span><span style="color: var(--text-secondary);"><strong>Old company:</strong> still being liquidated. New activity should not run through it.</span></li>
                     <li><span class="emoji">🧾</span><span style="color: var(--text-secondary);"><strong>New entity: sole trader.</strong> The new business can start as a sole trader. That makes it simple to pay community members who help during video shoots.</span></li>
-                    <li><span class="emoji">🏦</span><span style="color: var(--text-secondary);"><strong>Mettle account (being considered):</strong> Erdem is considering opening a Mettle business account so the sole trader can run for a limited time during validation. That keeps seminar income, helper payments, and room and storage costs separate from personal money.</span></li>
-                    <li><span class="emoji">🎥</span><span style="color: var(--text-secondary);"><strong>Shooting locations: sixth form colleges.</strong> They are great places to film. Paid community helpers would assist on shoot days (links to <a href="../hypotheses/hyp-h34.html" style="color: var(--color-primary);">H34</a>, members co-producing). Filming on college grounds needs the college's permission and consent from anyone on camera.</span></li>
+                    <li><span class="emoji">🏦</span><span style="color: var(--text-secondary);"><strong>Mettle application started:</strong> Erdem has started a Mettle business account application, so the sole trader can run for a limited time during validation. It keeps seminar income, Eventbrite fees, helper payments, insurance, and room and storage costs separate from personal money.</span></li>
+                    <li><span class="emoji">🧾</span><span style="color: var(--text-secondary);"><strong>HMRC sole trader registration: in progress.</strong> Erdem is applying to HMRC to register as a sole trader (self-employed). Steps and tax details are in the next section.</span></li>
+                    <li><span class="emoji">🎥</span><span style="color: var(--text-secondary);"><strong>Shooting locations: sixth form colleges.</strong> They are great places to film. Paid community helpers would assist on shoot days (<a href="../hypotheses/hyp-h34.html" style="color: var(--color-primary);">H34</a>). Filming on college grounds needs the college's permission and consent from anyone on camera.</span></li>
                 </ul>
+            </div>
+        </section>
+
+        <!-- Tax & sole trader -->
+        <section class="content-section animate-fade-in">
+            <h2 class="section-title">🧾 Sole Trader, HMRC &amp; Tax: Process and Sanity Check</h2>
+
+            <div class="card chart-wrap">
+                <h3 style="font-size: 1.05rem; margin-bottom: 0.75rem;">🪜 Registration process</h3>
+                <svg viewBox="0 0 680 150" role="img" aria-label="Process: register as self-employed with HMRC, receive UTR, open Mettle account, keep records, file Self Assessment by 31 January, pay tax by 31 January or through tax code">
+                    <defs>
+                        <marker id="arr3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/></marker>
+                    </defs>
+                    <g font-family="Inter, system-ui, sans-serif" font-size="11.5">
+                        <rect x="5" y="20" width="100" height="70" rx="10" fill="#f59e0b" fill-opacity="0.18" stroke="#f59e0b"/>
+                        <text x="55" y="45" text-anchor="middle" fill="currentColor" font-weight="700">🧾 Register</text>
+                        <text x="55" y="62" text-anchor="middle" fill="currentColor" fill-opacity="0.75" font-size="10.5">HMRC self-</text>
+                        <text x="55" y="76" text-anchor="middle" fill="currentColor" fill-opacity="0.75" font-size="10.5">employed</text>
+                        <rect x="120" y="20" width="100" height="70" rx="10" fill="#6366f1" fill-opacity="0.15" stroke="#6366f1"/>
+                        <text x="170" y="45" text-anchor="middle" fill="currentColor" font-weight="700">🔢 UTR</text>
+                        <text x="170" y="62" text-anchor="middle" fill="currentColor" fill-opacity="0.75" font-size="10.5">10-digit tax</text>
+                        <text x="170" y="76" text-anchor="middle" fill="currentColor" fill-opacity="0.75" font-size="10.5">reference</text>
+                        <rect x="235" y="20" width="100" height="70" rx="10" fill="#06b6d4" fill-opacity="0.15" stroke="#06b6d4"/>
+                        <text x="285" y="45" text-anchor="middle" fill="currentColor" font-weight="700">🏦 Mettle</text>
+                        <text x="285" y="62" text-anchor="middle" fill="currentColor" fill-opacity="0.75" font-size="10.5">application</text>
+                        <text x="285" y="76" text-anchor="middle" fill="currentColor" fill-opacity="0.75" font-size="10.5">started</text>
+                        <rect x="350" y="20" width="100" height="70" rx="10" fill="#ec4899" fill-opacity="0.15" stroke="#ec4899"/>
+                        <text x="400" y="45" text-anchor="middle" fill="currentColor" font-weight="700">📒 Records</text>
+                        <text x="400" y="62" text-anchor="middle" fill="currentColor" fill-opacity="0.75" font-size="10.5">income, costs,</text>
+                        <text x="400" y="76" text-anchor="middle" fill="currentColor" fill-opacity="0.75" font-size="10.5">invoices</text>
+                        <rect x="465" y="20" width="100" height="70" rx="10" fill="#10b981" fill-opacity="0.15" stroke="#10b981"/>
+                        <text x="515" y="45" text-anchor="middle" fill="currentColor" font-weight="700">📝 File</text>
+                        <text x="515" y="62" text-anchor="middle" fill="currentColor" fill-opacity="0.75" font-size="10.5">Self Assessment</text>
+                        <text x="515" y="76" text-anchor="middle" fill="currentColor" fill-opacity="0.75" font-size="10.5">by 31 Jan</text>
+                        <rect x="580" y="20" width="95" height="70" rx="10" fill="#ef4444" fill-opacity="0.15" stroke="#ef4444"/>
+                        <text x="627" y="45" text-anchor="middle" fill="currentColor" font-weight="700">💷 Pay</text>
+                        <text x="627" y="62" text-anchor="middle" fill="currentColor" fill-opacity="0.75" font-size="10.5">31 Jan, or via</text>
+                        <text x="627" y="76" text-anchor="middle" fill="currentColor" fill-opacity="0.75" font-size="10.5">tax code</text>
+                        <path d="M105,55 L118,55" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr3)"/>
+                        <path d="M220,55 L233,55" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr3)"/>
+                        <path d="M335,55 L348,55" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr3)"/>
+                        <path d="M450,55 L463,55" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr3)"/>
+                        <path d="M565,55 L578,55" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr3)"/>
+                        <text x="5" y="118" fill="#f59e0b" font-size="11.5">◀ in progress</text>
+                        <text x="235" y="118" fill="#06b6d4" font-size="11.5">◀ started</text>
+                        <text x="5" y="140" fill="currentColor" fill-opacity="0.6" font-size="11">Start in 2026/27 (tax year ends 5 Apr 2027) → register by 5 Oct 2027 → file and pay by 31 Jan 2028.</text>
+                    </g>
+                </svg>
+            </div>
+
+            <div class="learn-grid" style="margin-top: 1.25rem;">
+                <div class="learn-card">
+                    <h3>🧾 1. Register with HMRC</h3>
+                    <p>Register online on GOV.UK as self-employed (a sole trader) with a Government Gateway login. HMRC posts a 10-digit UTR. Deadline: 5 October after the tax year the trade starts. Gross income under £1,000 a year is covered by the trading allowance, but Erdem's costs are higher than income, so registering lets him claim the real costs instead.</p>
+                </div>
+                <div class="learn-card">
+                    <h3>🏦 2. Mettle for the business money</h3>
+                    <p>HMRC does not require a separate account, but one makes the books simple. Every ticket, fee, room, taxi, refreshment, GPU and helper payment goes through Mettle. Mettle has offered FreeAgent bookkeeping at no cost; check the current terms when the account opens.</p>
+                </div>
+                <div class="learn-card">
+                    <h3>🤝 3. How to pay Marianna and helpers</h3>
+                    <p>Simplest route: Marianna (and any shoot helper) works as a freelancer, sends an invoice, and Erdem pays it from Mettle. The sole trader records it as a business cost, and she declares it on her own tax return. Avoid fixed hours and direct control; that looks like employment, which would mean running payroll. Keep a short written agreement for each job.</p>
+                </div>
+                <div class="learn-card">
+                    <h3>💷 4. Paying Self Assessment tax</h3>
+                    <p>The inside-IR35 contract pays through PAYE, so most tax is already taken. The sole trader result goes on one Self Assessment return, filed online by 31 January. Pay by bank transfer on GOV.UK, or if the bill is under £3,000 and the return is filed online by 30 December, ask HMRC to collect it through the PAYE tax code. Payments on account usually don't apply when 80%+ of tax is already taken at source.</p>
+                </div>
+            </div>
+
+            <div class="card chart-wrap" style="margin-top: 1.25rem;">
+                <h3 style="font-size: 1.05rem; margin-bottom: 0.75rem;">📶 Where sole trader profit lands next to a £100k+ PAYE job (England, 2026/27 bands)</h3>
+                <svg viewBox="0 0 680 230" role="img" aria-label="Marginal income tax rate by total income: 0 percent to 12,570, 20 percent to 50,270, 40 percent to 100,000, effective 60 percent from 100,000 to 125,140, 45 percent above. Inside IR35 pay already reaches above 100,000, so sole trader profit is taxed at 60 or 45 percent">
+                    <g font-family="Inter, system-ui, sans-serif" font-size="11.5">
+                        <line x1="50" y1="180" x2="660" y2="180" stroke="currentColor" stroke-opacity="0.4"/>
+                        <line x1="50" y1="30" x2="50" y2="180" stroke="currentColor" stroke-opacity="0.4"/>
+                        <text x="44" y="184" text-anchor="end" fill="currentColor" fill-opacity="0.6">0%</text>
+                        <text x="44" y="134" text-anchor="end" fill="currentColor" fill-opacity="0.6">20%</text>
+                        <text x="44" y="84" text-anchor="end" fill="currentColor" fill-opacity="0.6">40%</text>
+                        <text x="44" y="34" text-anchor="end" fill="currentColor" fill-opacity="0.6">60%</text>
+                        <!-- x scale: £0..£150k over 610px → 4.067 px per £1k -->
+                        <rect x="50" y="179" width="51" height="1" fill="#10b981"/>
+                        <rect x="101" y="130" width="153" height="50" fill="#10b981" fill-opacity="0.55"/>
+                        <rect x="254" y="80" width="203" height="100" fill="#f59e0b" fill-opacity="0.6"/>
+                        <rect x="457" y="30" width="102" height="150" fill="#ef4444" fill-opacity="0.7"/>
+                        <rect x="559" y="67.5" width="101" height="112.5" fill="#ef4444" fill-opacity="0.45"/>
+                        <text x="177" y="124" text-anchor="middle" fill="currentColor">20%</text>
+                        <text x="355" y="74" text-anchor="middle" fill="currentColor">40%</text>
+                        <text x="508" y="24" text-anchor="middle" fill="currentColor" font-weight="700">60% trap</text>
+                        <text x="610" y="61" text-anchor="middle" fill="currentColor">45%</text>
+                        <text x="101" y="198" text-anchor="middle" fill="currentColor" fill-opacity="0.65">£12.6k</text>
+                        <text x="254" y="198" text-anchor="middle" fill="currentColor" fill-opacity="0.65">£50.3k</text>
+                        <text x="457" y="198" text-anchor="middle" fill="currentColor" fill-opacity="0.65">£100k</text>
+                        <text x="559" y="198" text-anchor="middle" fill="currentColor" fill-opacity="0.65">£125.1k</text>
+                        <rect x="50" y="205" width="420" height="16" rx="3" fill="#6366f1" fill-opacity="0.45"/>
+                        <text x="58" y="217" fill="currentColor" font-size="11">💼 Inside-IR35 PAYE pay (£100k+) fills these bands first</text>
+                        <rect x="472" y="205" width="188" height="16" rx="3" fill="#ec4899" fill-opacity="0.6"/>
+                        <text x="480" y="217" fill="currentColor" font-size="11">🧾 sole trader profit sits here</text>
+                    </g>
+                </svg>
+                <p class="chart-note">Between £100k and £125,140 the personal allowance is withdrawn (£1 for every £2), so each extra £1 costs 60p in tax. Scotland has different bands. Class 4 National Insurance is worked out on the sole trader profit alone: 0% up to £12,570 of profit, 6% to £50,270, 2% above. Check the current figures on GOV.UK before filing.</p>
+            </div>
+
+            <div class="spec-box" style="margin-top: 1.25rem; border-left-color: #ef4444;">
+                <div class="spec-title">🧪 Sanity check: "a sole trader account keeps me out of the high tax bracket"</div>
+                <div class="spec-desc">
+                    <strong>❌ Not true.</strong> A sole trader is not a separate taxpayer. Its profit is added to Erdem's other income on one Self Assessment return, on top of £100k+ of inside-IR35 pay. So any <strong>profit</strong> is taxed at <strong>60%</strong> (£100k&ndash;£125,140) or <strong>45%</strong> (above that), not a lower rate. A Mettle account is a bank account. It changes the bookkeeping, not the tax rate.
+                    <br><br>
+                    <strong>✅ Why the sole trader still makes sense:</strong>
+                    <ul style="padding-left: 1.1rem; line-height: 1.6; margin: 0.4rem 0 0;">
+                        <li>📉 <strong>Losses can reduce tax on the PAYE pay.</strong> While costs (£584/mo + £44/event) are higher than income, the trade makes a loss. A loss from a real trade run on a commercial basis, with a view to profit, can usually be set against the same year's or the previous year's other income ("sideways loss relief"). That gives relief at Erdem's top rate. <em>Illustration only:</em> a £5,000 loss saves about £2,000 at 40%, or about £3,000 if it falls in the 60% band.</li>
+                        <li>🖥️ <strong>Equipment counts.</strong> A GPU or workstation bought for the trade is usually deductible in full when bought (cash basis or annual investment allowance), less any private-use share.</li>
+                        <li>🤝 <strong>Clean way to pay people.</strong> Marianna's and the helpers' invoices are business costs, paid from Mettle.</li>
+                        <li>⚠️ <strong>Limits to know:</strong> if Erdem spends under 10 hours a week on the trade, sideways loss relief is capped at £25,000 a year (the "non-active trader" rule). Total reliefs are capped at the greater of £50,000 or 25% of income. HMRC can refuse relief if the trade looks like a hobby, so keep a written business plan and the break-even numbers on this page.</li>
+                        <li>💡 <strong>The real lever for the 60% trap</strong> is outside the sole trader: pension contributions (personal or salary sacrifice through the umbrella) or Gift Aid lower "adjusted net income" and can win back the personal allowance.</li>
+                    </ul>
+                    <br>
+                    Not required yet: VAT (only above £90,000 taxable turnover) and Making Tax Digital for Income Tax (only once self-employment plus property income is over £50,000 from April 2026, £30,000 from April 2027, £20,000 from April 2028).
+                    <br><br>
+                    <em>This is general guidance, not tax advice. Rules and thresholds change; confirm with an accountant before relying on loss relief.</em>
+                </div>
             </div>
         </section>
 
@@ -198,14 +643,16 @@
         <section class="content-section animate-fade-in">
             <h2 class="section-title">⏳ Founder Time &amp; Next Steps</h2>
             <div class="card">
-                <p style="color: var(--text-secondary); line-height: 1.6;">Erdem keeps working as a contractor and makes videos whenever he has time. That keeps the business alive while costs are higher than income, and every unpaid hour still counts against the <a href="../hypotheses/hyp-h33.html" style="color: var(--color-primary);">H33 £100k pure-time pivot</a> ledger.</p>
+                <p style="color: var(--text-secondary); line-height: 1.6;">Erdem keeps working as a contractor and makes videos whenever he has time. Local AI generation makes that time go further. Every unpaid hour still counts against the <a href="../hypotheses/hyp-h33.html" style="color: var(--color-primary);">H33 £100k pure-time pivot</a> ledger.</p>
                 <ol style="color: var(--text-secondary); line-height: 1.7; padding-left: 1.25rem; margin-top: 0.75rem;">
-                    <li>Decide on the Mettle account and register as a sole trader, before paying the first shoot helper.</li>
-                    <li>Track Skool member count against the ~5,500 break-even line every month (H36).</li>
-                    <li>Run more Eventbrite seminars: each one pays for its room and collects feedback (H17).</li>
-                    <li>Log every new certificate after Sude's with first name only (H8).</li>
-                    <li>Keep making $3 videos with Remotion, HyperFrames, and GSAP, and track views per video (H2 / H10).</li>
-                    <li>Decide whether the £200 Eventbrite income counts toward the $10k Stage 2 gate (H9). If it does, that is about 2.5% of the gate.</li>
+                    <li>🖥️ Run the 1-GPU local AI demo, then produce the missing Skool course videos with Flux + Kokoro (H37).</li>
+                    <li>🤝 Invite Marianna into the video production meetings.</li>
+                    <li>🎟️ Price and fill events for 3+ tickets each; aim for fuller rooms over more rooms (H17).</li>
+                    <li>🏙️ Pick the second city only once Cambridge events reliably break even (H18).</li>
+                    <li>🏦 Decide on the Mettle account and register as a sole trader before paying the first shoot helper.</li>
+                    <li>👥 Track Skool members monthly against the ~5,840 break-even line (H36).</li>
+                    <li>🎓 Log every new certificate after Sude's, first names only (H8).</li>
+                    <li>💷 Decide whether Eventbrite income counts toward the $10k Stage 2 gate (H9). Net £180 would be about 2.3% of it.</li>
                 </ol>
             </div>
         </section>
@@ -215,8 +662,9 @@
             <div class="card">
                 <ul class="emoji-list">
                     <li><span class="emoji">🖼️</span><span style="color: var(--text-secondary);"><a href="../bmc/business-model-canvas.html" style="color: var(--color-primary);">Business Model Canvas</a>, updated with this report</span></li>
-                    <li><span class="emoji">💰</span><span style="color: var(--text-secondary);"><a href="../bmc/bmc-cost-structure.html" style="color: var(--color-primary);">Cost Structure</a> &middot; 💵 <a href="../bmc/bmc-revenue-streams.html" style="color: var(--color-primary);">Revenue Streams</a></span></li>
+                    <li><span class="emoji">💰</span><span style="color: var(--text-secondary);"><a href="../bmc/bmc-cost-structure.html" style="color: var(--color-primary);">Cost Structure</a> &middot; 💵 <a href="../bmc/bmc-revenue-streams.html" style="color: var(--color-primary);">Revenue Streams</a> &middot; 🏗️ <a href="../bmc/bmc-key-resources.html" style="color: var(--color-primary);">Key Resources</a></span></li>
                     <li><span class="emoji">🧪</span><span style="color: var(--text-secondary);"><a href="../dashboard/confidence-report.html" style="color: var(--color-primary);">Confidence Report</a></span></li>
+                    <li><span class="emoji">📺</span><span style="color: var(--text-secondary);"><a href="https://www.youtube.com/@RifatErdemSahin" target="_blank" rel="noopener" style="color: var(--color-primary);">YouTube: @RifatErdemSahin</a></span></li>
                     <li><span class="emoji">📚</span><span style="color: var(--text-secondary);"><a href="reports-hub.html" style="color: var(--color-primary);">All Reports</a></span></li>
                 </ul>
             </div>
@@ -230,7 +678,7 @@
                 <span class="footer-text">Prepared for: Rifat Erdem Sahin</span>
             </div>
             <span class="footer-text" style="font-size: 0.8rem; opacity: 0.85; border-top: 1px solid rgba(255,255,255,0.05); width: 100%; padding-top: 0.5rem; margin-top: 0.5rem;">
-                Latest Change: November 2026 business model update published (2026-11-29) (<a href="https://github.com/rifaterdemsahin/AI-Certification-Customer-Development/commits/main/5_Symbols/reports/november-2026-business-update.html" target="_blank" style="color: var(--color-primary); text-decoration: underline;">GitHub Page History</a> | <a href="https://rifaterdemsahin.github.io/AI-Certification-Customer-Development/5_Symbols/reports/november-2026-business-update.html" target="_blank" style="color: var(--color-primary); text-decoration: underline;">Live Page</a>)
+                Latest Change: v1.1 adds per-event costs, break-even and YouTube trend charts, the local AI studio, and the plan (2026-11-29) (<a href="https://github.com/rifaterdemsahin/AI-Certification-Customer-Development/commits/main/5_Symbols/reports/november-2026-business-update.html" target="_blank" style="color: var(--color-primary); text-decoration: underline;">GitHub Page History</a> | <a href="https://rifaterdemsahin.github.io/AI-Certification-Customer-Development/5_Symbols/reports/november-2026-business-update.html" target="_blank" style="color: var(--color-primary); text-decoration: underline;">Live Page</a>)
             </span>
         </div>
     </footer>

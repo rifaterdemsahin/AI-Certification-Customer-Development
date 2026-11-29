@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H37 · Local AI Video Studio | AI Certification Helper</title>
+    <link rel="stylesheet" href="../toolbox/style.css">
+</head>
+<body>
+    <div id="site-header"></div>
+
+    <main class="container">
+
+        <a href="hypothesis.html" style="color: var(--text-secondary); text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; margin-bottom: 1.5rem; font-weight: 500;">
+            &larr; Back to Hypothesis Tracker
+        </a>
+
+        <div class="card animate-fade-in" style="margin-bottom: 2rem; border-left: 5px solid #94a3b8;">
+            <span class="badge" style="background-color: rgba(148, 163, 184, 0.15); color: #cbd5e1; border-color: rgba(148, 163, 184, 0.3);">Cross-Stage &middot; Production &middot; <a href="../reports/november-2026-business-update.html" style="color: inherit;">November 2026 Report</a></span>
+            <h1 style="font-family: var(--font-heading); font-size: 2.1rem; margin-bottom: 1rem;">🖥️ H37 &middot; Local AI Video Studio Closes the Skool Video Gap</h1>
+            <span class="status-pill" style="color: #cbd5e1;">⚪ Planned</span>
+            <p style="color: var(--text-secondary); margin-top: 1rem; max-width: 82ch; line-height: 1.65;">
+                Erdem can now make the course videos locally with AI: 🎨 <strong>Flux</strong> for images and 🎙️ <strong>Kokoro</strong> for voice, timed with ⏱️ GSAP and rendered in Remotion or HyperFrames. The claim is that <strong>one local GPU</strong> is enough to produce every missing Skool course video, closing the video gap. The storage unit then becomes the home of a <strong>12-GPU local inference rig</strong>, once the Threadripper PRO 3995WX (WRX80) workstation is fixed and the 1-GPU demo works. Founder plan, 29 November 2026.
+            </p>
+        </div>
+
+        <section class="content-section animate-fade-in">
+            <h2 class="section-title">🧭 Premise → Conclusion → Status</h2>
+            <div class="card" style="overflow-x: auto;">
+                <svg class="svg-diagram" viewBox="0 0 720 230" style="max-width: 100%; width: 100%; height: auto;" role="img" aria-label="Flow diagram: premises leading to conclusion H37, status Planned">
+                    <rect x="10" y="20" width="210" height="200" rx="12" fill="rgba(148,163,184,0.07)" stroke="#94a3b8" stroke-width="1.5"/>
+                    <text x="115" y="44" text-anchor="middle" fill="#cbd5e1" font-size="12" font-weight="700" font-family="Inter, sans-serif" letter-spacing="1">PREMISES</text>
+                    <text x="115" y="70" text-anchor="middle" fill="var(--text-secondary)" font-size="9.5" font-family="Inter, sans-serif">
+                        <tspan x="115" dy="0">P1: Skool lessons have</tspan>
+                        <tspan x="115" dy="13">text but missing videos.</tspan>
+                        <tspan x="115" dy="13">P2: Flux + Kokoro run</tspan>
+                        <tspan x="115" dy="13">locally on one GPU.</tspan>
+                        <tspan x="115" dy="13">P3: Cloud videos cost ~$3</tspan>
+                        <tspan x="115" dy="13">each, 10 a month today.</tspan>
+                        <tspan x="115" dy="13">P4: GSAP + Remotion /</tspan>
+                        <tspan x="115" dy="13">HyperFrames already work.</tspan>
+                    </text>
+                    <polygon points="224,118 251,125 224,132" fill="var(--text-muted)"/>
+                    <rect x="255" y="20" width="210" height="200" rx="12" fill="rgba(148,163,184,0.12)" stroke="#94a3b8" stroke-width="1.5"/>
+                    <text x="360" y="44" text-anchor="middle" fill="#cbd5e1" font-size="12" font-weight="700" font-family="Inter, sans-serif" letter-spacing="1">CONCLUSION</text>
+                    <text x="360" y="78" text-anchor="middle" fill="var(--text-primary)" font-size="9.5" font-family="Inter, sans-serif">
+                        <tspan x="360" dy="0">One local GPU produces</tspan>
+                        <tspan x="360" dy="13">every missing Skool course</tspan>
+                        <tspan x="360" dy="13">video at near-zero cost per</tspan>
+                        <tspan x="360" dy="13">video. Scale to 12 GPUs</tspan>
+                        <tspan x="360" dy="13">only after the demo works.</tspan>
+                    </text>
+                    <polygon points="469,118 496,125 469,132" fill="var(--text-muted)"/>
+                    <rect x="500" y="20" width="210" height="200" rx="12" fill="rgba(148,163,184,0.08)" stroke="#94a3b8" stroke-width="1.5"/>
+                    <text x="605" y="44" text-anchor="middle" fill="#cbd5e1" font-size="12" font-weight="700" font-family="Inter, sans-serif" letter-spacing="1">STATUS</text>
+                    <text x="605" y="92" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-weight="700" font-family="Inter, sans-serif">⚪ Planned</text>
+                    <text x="605" y="118" text-anchor="middle" fill="var(--text-secondary)" font-size="9" font-family="Inter, sans-serif">
+                        <tspan x="605" dy="0">Pipeline chosen; the</tspan>
+                        <tspan x="605" dy="13">1-GPU demo has not run.</tspan>
+                        <tspan x="605" dy="13">Video gap not yet counted.</tspan>
+                    </text>
+                </svg>
+            </div>
+        </section>
+
+        <section class="content-section animate-fade-in">
+            <h2 class="section-title">📐 Experiment &amp; Kill Signal</h2>
+            <div class="card">
+                <ul class="emoji-list">
+                    <li><span class="emoji">🔢</span><span style="color: var(--text-secondary);"><strong>Baseline first:</strong> count Skool lessons that have no video yet (the gap) and log it on this page.</span></li>
+                    <li><span class="emoji">🧪</span><span style="color: var(--text-secondary);"><strong>Experiment:</strong> run the 1-GPU demo live (Sunday lab / YouTube), then produce the missing lessons locally. Log videos per week, minutes of founder time per video, and cost per video.</span></li>
+                    <li><span class="emoji">🎯</span><span style="color: var(--text-secondary);"><strong>Target:</strong> the gap reaches zero; cost per video below the ~$3 cloud cost; quality holds (retention &gt;40%, H10; member comments, H34).</span></li>
+                    <li><span class="emoji">⛔</span><span style="color: var(--text-secondary);"><strong>Kill signal:</strong> local videos take more founder time than cloud ones, or retention drops below 40%. Then stay on cloud generation and do not build the 12-GPU rig.</span></li>
+                    <li><span class="emoji">🤖</span><span style="color: var(--text-secondary);"><strong>Scope note:</strong> the £100/mo AI bill includes DeepInfra running the 300-bot enterprise framework. Moving that onto local GPUs is a separate decision, not part of this test.</span></li>
+                    <li><span class="emoji">🎙️</span><span style="color: var(--text-secondary);"><strong>Voice rule unchanged:</strong> Kokoro may teach; spoken Skool / Sunday / Delivery Pilot asks stay founder-recorded.</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="content-section animate-fade-in">
+            <h2 class="section-title">🔗 Related</h2>
+            <div class="grid">
+                <div class="col-4">
+                    <div class="card" style="height: 100%;">
+                        <h3 style="font-size: 1.05rem; margin-bottom: 0.5rem;"><a href="../reports/november-2026-business-update.html" style="color: var(--color-primary);">November 2026 Report</a></h3>
+                        <p style="color: var(--text-secondary); font-size: 0.85rem; line-height: 1.55;">The pipeline diagram, the plan, and the cost numbers behind this test.</p>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="card" style="height: 100%;">
+                        <h3 style="font-size: 1.05rem; margin-bottom: 0.5rem;"><a href="hyp-h2.html" style="color: var(--color-primary);">H2 Animation</a></h3>
+                        <p style="color: var(--text-secondary); font-size: 0.85rem; line-height: 1.55;">Local videos still have to hold the animated-format quality bar.</p>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="card" style="height: 100%;">
+                        <h3 style="font-size: 1.05rem; margin-bottom: 0.5rem;"><a href="hyp-h34.html" style="color: var(--color-primary);">H34 Co-Production</a></h3>
+                        <p style="color: var(--text-secondary); font-size: 0.85rem; line-height: 1.55;">Marianna's support in production meetings and member comments shape each cut.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-container" style="display: flex; flex-direction: column; align-items: center; gap: 0.5rem; text-align: center;">
+            <div style="display: flex; justify-content: space-between; width: 100%; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                <span class="footer-text">© 2026 AI Certification Helper. Customer Development blueprint based on Steve Blank's framework.</span>
+                <span class="footer-text">Prepared for: Rifat Erdem Sahin</span>
+            </div>
+            <span class="footer-text" style="font-size: 0.8rem; opacity: 0.85; border-top: 1px solid rgba(255,255,255,0.05); width: 100%; padding-top: 0.5rem; margin-top: 0.5rem;">
+                Latest Change: Created H37 from the November 2026 business update v1.1 (2026-11-29) (<a href="https://github.com/rifaterdemsahin/AI-Certification-Customer-Development/commits/main/5_Symbols/hypotheses/hyp-h37.html" target="_blank" style="color: var(--color-primary); text-decoration: underline;">GitHub Page History</a>)
+            </span>
+        </div>
+    </footer>
+
+    <script src="../toolbox/nav.js"></script>
+    <script src="../toolbox/main.js"></script>
+</body>
+</html>
